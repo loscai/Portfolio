@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://loscai.github.io/Portfolio/sitemap.xml
+Sitemap: https://devc0lportfoliosite.vercel.app/sitemap.xml

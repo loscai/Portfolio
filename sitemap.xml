@@ -2,7 +2,7 @@
 <!-- Aggiornare l'URL in <loc> quando sarà attivo un dominio proprietario -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://loscai.github.io/Portfolio/</loc>
+    <loc>https://devc0lportfoliosite.vercel.app/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>

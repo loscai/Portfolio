@@ -23,6 +23,6 @@ export const SITE_CONFIG = Object.freeze({
   desktopBreakpointPx: 960,
   linkedinUrl: 'https://www.linkedin.com/in/christian-colombo-783b6a262/',
   githubUrl: 'https://github.com/loscai',
-  portfolio3dUrl: 'https://devc0lportfoliosite.vercel.app/',
   // TODO Go-Live dominio: aggiungere email su dominio proprietario
+  // TODO Go-Live Laboratorio 3D: aggiungere URL dedicato del Portfolio 3D (PORTFOLIO_SERIO)
 });
