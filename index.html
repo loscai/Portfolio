@@ -1,550 +1,1566 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christian Colombo | Siti Web Veloci e Su Misura per PMI — Cantù, Como e Brianza</title>
+  <meta name="description" content="Realizzazione di siti web veloci, moderni e orientati ai contatti per PMI, artigiani, showroom e professionisti a Cantù, Como, Monza Brianza e da remoto in tutta Italia. Richiedi un'analisi gratuita.">
+  <meta name="author" content="Christian Colombo">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1B365D">
 
-    <!-- SEO Primary Meta Tags  -->
-    <title>Christian Colombo | Full-Stack Web Developer & Software Engineer</title>
-    <meta name="title" content="Christian Colombo | Full-Stack Web Developer & Software Engineer">
-    <meta name="description" content="Full-Stack Web Developer & Software Engineer. Applicazioni web moderne, backend robusti e interfacce responsive con HTML, CSS, JavaScript, TypeScript, PHP, Python e .NET.">
-    <meta name="author" content="Christian Colombo">
-    <meta name="keywords" content="Full-Stack Developer, Web Developer, Software Engineer, PHP, JavaScript, TypeScript, Python, C++, .NET, React, Node.js, freelance developer, sviluppatore web, Italia">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#7c3aed">
-    <link rel="canonical" href="https://christiancolombo.dev/">
+  <!-- TODO Go-Live: aggiornare canonical e og:url se il dominio definitivo cambia -->
+  <link rel="canonical" href="https://christiancolombo.dev/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://christiancolombo.dev/">
-    <meta property="og:title" content="Christian Colombo | Full-Stack Web Developer & Software Engineer">
-    <meta property="og:description" content="Dal desktop al cloud, dal C++ al web moderno. Soluzioni scalabili e architetture solide.">
-    <meta property="og:image" content="https://christiancolombo.dev/images/og-image.png">
-    <meta property="og:locale" content="it_IT">
-    <meta property="og:site_name" content="Christian Colombo - Portfolio">
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:url" content="https://christiancolombo.dev/">
+  <meta property="og:site_name" content="Christian Colombo — Sviluppo Web PMI">
+  <meta property="og:title" content="Siti Web Veloci e Su Misura per PMI | Christian Colombo">
+  <meta property="og:description" content="Siti aziendali ad alte prestazioni, design mobile-first e percorsi chiari verso la richiesta di preventivo. Base a Cantù (CO), operativo in tutta Italia.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Christian Colombo | Siti Web Veloci e Su Misura per PMI">
+  <meta name="twitter:description" content="Siti aziendali moderni, veloci e senza plugin fragili per PMI a Cantù, Como, Brianza e in tutta Italia.">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://christiancolombo.dev/">
-    <meta name="twitter:title" content="Christian Colombo | Full-Stack Web Developer & Software Engineer">
-    <meta name="twitter:description" content="Dal desktop al cloud, dal C++ al web moderno. Soluzioni scalabili e architetture solide.">
-    <meta name="twitter:image" content="https://christiancolombo.dev/images/og-image.png">
+  <!-- Font Google (Plus Jakarta Sans + Inter) & DNS hint SDK -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Fogli di stile modulari -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
 
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
+  <!-- Dati strutturati JSON-LD (ProfessionalService + Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Person",
+        "@id": "https://christiancolombo.dev/#person",
         "name": "Christian Colombo",
-        "url": "https://christiancolombo.dev",
-        "jobTitle": "Full-Stack Web Developer & Software Engineer",
-        "description": "Full-Stack Web Developer & Software Engineer. Applicazioni web moderne, backend robusti e interfacce responsive.",
-        "knowsAbout": ["JavaScript", "TypeScript", "PHP", "Python", "C++", "C#", ".NET", "HTML", "CSS", "SQL", "MongoDB", "React", "Node.js", "REST API", "Docker", "Git"],
-        "sameAs": [
-            "https://github.com/loscai",
-            "https://www.linkedin.com/in/christian-colombo-783b6a262/"
-        ],
-        "email": "christiancolombo2k5@gmail.com",
-        "nationality": {
-            "@type": "Country",
-            "name": "Italy"
+        "jobTitle": "Consulente & Sviluppatore Web per PMI",
+        "url": "https://christiancolombo.dev/",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Cantù, Como, Italia"
         },
-        "knowsLanguage": ["Italian", "English"],
-        "hasOccupation": {
-            "@type": "Occupation",
-            "name": "Full-Stack Web Developer",
-            "occupationLocation": {
-                "@type": "Country",
-                "name": "Italy"
-            },
-            "skills": "JavaScript, TypeScript, PHP, Python, C++, C#, .NET, HTML, CSS, SQL, MongoDB, React, Node.js"
-        }
-    }
-    </script>
+        "sameAs": [
+          "https://github.com/loscai",
+          "https://www.linkedin.com/in/christian-colombo-783b6a262/"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://christiancolombo.dev/#service",
+        "name": "Christian Colombo — Sviluppo Web & Soluzioni Digitali",
+        "url": "https://christiancolombo.dev/",
+        "description": "Progettazione e sviluppo di siti web veloci, moderni e su misura per PMI, showroom, aziende locali e agenzie web.",
+        "founder": {
+          "@id": "https://christiancolombo.dev/#person"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Cantù",
+          "addressRegion": "CO",
+          "addressCountry": "IT"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Cantù" },
+          { "@type": "AdministrativeArea", "name": "Provincia di Como" },
+          { "@type": "AdministrativeArea", "name": "Provincia di Monza e della Brianza" },
+          { "@type": "AdministrativeArea", "name": "Lombardia" },
+          { "@type": "Country", "name": "Italia" }
+        ],
+        "serviceType": [
+          "Sviluppo Siti Web Aziendali",
+          "Restyling Siti Web PMI",
+          "Sviluppo Frontend React e Next.js",
+          "Vetrine e Configuratori Web 3D"
+        ],
+        "sameAs": [
+          "https://github.com/loscai",
+          "https://www.linkedin.com/in/christian-colombo-783b6a262/"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-    <canvas id="particles-canvas"></canvas>
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
 
-    <!-- NAVBAR -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-bracket">{</span> dev <span class="logo-bracket">}</span>
-            </a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#about" class="nav-link" data-i18n="nav.about">Chi Sono</a></li>
-                <li><a href="#stack" class="nav-link" data-i18n="nav.stack">Tech Stack</a></li>
-                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Progetti</a></li>
-                <li><a href="#contact" class="nav-link nav-link--cta" data-i18n="nav.contact">Collaboriamo</a></li>
-            </ul>
-            <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">
-                <span class="lang-flag" id="lang-flag">🇮🇹</span>
-                <span class="lang-code" id="lang-code">IT</span>
-            </button>
-            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-                <span class="theme-icon" id="theme-icon">🌙</span>
-            </button>
-        </div>
+  <!-- Header & Navigazione Sticky -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Christian Colombo — Torna all'inizio">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span class="brand-text">
+          <span class="brand-name">Christian Colombo</span>
+          <span class="brand-role">Sviluppo Web &amp; Soluzioni Digitali</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#soluzioni">Soluzioni</a></li>
+          <li><a class="nav-link" href="#progetti">Progetti</a></li>
+          <li><a class="nav-link" href="#pacchetti">Pacchetti</a></li>
+          <li><a class="nav-link" href="#metodo">Metodo</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#contatti" class="btn btn-primary btn-sm" data-select-package="analisi">Analisi gratuita</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Apri menu di navigazione"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigazione mobile" hidden>
+      <div class="container mobile-nav-inner">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="#soluzioni">Soluzioni</a></li>
+          <li><a class="mobile-nav-link" href="#progetti">Progetti &amp; Concept</a></li>
+          <li><a class="mobile-nav-link" href="#agenzie">Per Agenzie &amp; Web 3D</a></li>
+          <li><a class="mobile-nav-link" href="#pacchetti">Pacchetti &amp; Prezzi</a></li>
+          <li><a class="mobile-nav-link" href="#metodo">Come lavoriamo</a></li>
+          <li><a class="mobile-nav-link" href="#chi-sono">Chi sono</a></li>
+          <li><a class="mobile-nav-link" href="#faq">Domande frequenti</a></li>
+        </ul>
+        <a href="#contatti" class="btn btn-primary btn-full" data-select-package="analisi">Richiedi analisi gratuita</a>
+      </div>
     </nav>
+  </header>
 
-    <!-- HERO -->
-    <section class="hero" id="hero">
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                <span data-i18n="hero.badge">Disponibile per nuovi progetti</span>
-            </div>
-            <h1 class="hero-title">
-                <span data-i18n="hero.title1">Trasformo idee complesse in</span>
-                <span class="gradient-text" data-i18n="hero.title2">software che funziona.</span>
-            </h1>
-            <div class="hero-subtitle">
-                <span class="typing-prefix">&gt;&nbsp;</span>
-                <span class="typing-text" id="typing-text"></span>
-                <span class="typing-cursor">|</span>
-            </div>
-            <p class="hero-description" data-i18n="hero.description">
-                Full-Stack Web Developer &amp; Software Engineer. Progetto architetture backend robuste,
-                ottimizzo software desktop e costruisco interfacce web responsive che scalano con il tuo business.
+  <main id="main-content">
+    <!-- 1. HERO B2B -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="badge badge--teal hero-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              Cantù · Como · Brianza · Remoto in tutta Italia
             </p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">
-                    <span data-i18n="hero.cta1">Scopri i miei lavori</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                </a>
-                <a href="#contact" class="btn btn-outline" data-i18n="hero.cta2">Parliamone</a>
+            <h1 id="hero-title" class="hero-title">
+              Siti web veloci e su misura per aziende che vogliono più clienti online.
+            </h1>
+            <p class="hero-lead">
+              Un sito lento o datato fa perdere richieste di preventivo ogni settimana. Progetto siti aziendali leggeri, chiari da smartphone e pensati per trasformare le visite in telefonate e contatti qualificati — senza template pesanti né vincoli nascosti.
+            </p>
+            <div class="hero-actions">
+              <a href="#contatti" class="btn btn-primary btn-lg" data-select-package="analisi">
+                Richiedi analisi gratuita
+              </a>
+              <a href="#pacchetti" class="btn btn-secondary btn-lg">
+                Vedi pacchetti e progetti
+              </a>
             </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
-                    <span class="stat-label" data-i18n="hero.stat1">Anni nel settore</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number" data-count="20">0</span><span class="stat-suffix">+</span>
-                    <span class="stat-label" data-i18n="hero.stat2">Soluzioni rilasciate</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number" data-count="99">0</span><span class="stat-suffix">%</span>
-                    <span class="stat-label" data-i18n="hero.stat3">Uptime medio</span>
-                </div>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <div class="code-window">
-                <div class="code-header">
-                    <div class="code-dots">
-                        <span class="dot dot-red"></span>
-                        <span class="dot dot-yellow"></span>
-                        <span class="dot dot-green"></span>
-                    </div>
-                    <span class="code-title">developer.js</span>
-                </div>
-                <pre class="code-body"><code><span class="ck">const</span> <span class="ct">developer</span> = {
-    <span class="cf">role</span>: <span class="cs">"Full-Stack Web Dev"</span>,
-    <span class="cf">stack</span>: [<span class="cs">"JS"</span>, <span class="cs">"TS"</span>, <span class="cs">"PHP"</span>, <span class="cs">"Python"</span>, <span class="cs">"C++"</span>],
-    <span class="cf">available</span>: <span class="cn">true</span>,
+            <p class="hero-micro">
+              Nessun impegno: invii l'indirizzo del tuo sito attuale e ricevi entro 24h lavorative una diagnosi chiara con 3 miglioramenti concreti.
+            </p>
+          </div>
 
-    <span class="cf">build</span>() {
-        <span class="ck">return</span> <span class="cs">"🚀 Shipping quality code."</span>;
-    }
-};</code></pre>
+          <!-- Pannello Visivo: Scheda Audit & Performance Reale -->
+          <div class="hero-visual" role="region" aria-label="Anteprima standard di qualità e performance di un sito aziendale moderno">
+            <div class="audit-card">
+              <div class="audit-card-top">
+                <div class="audit-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="audit-url">report-performance · standard consegna</span>
+                <span class="audit-pill">Verificato</span>
+              </div>
+
+              <div class="audit-card-body">
+                <div class="audit-score-row">
+                  <div class="score-ring" aria-hidden="true">
+                    <svg viewBox="0 0 88 88" width="84" height="84">
+                      <circle cx="44" cy="44" r="36" fill="none" stroke="#E2E8F0" stroke-width="7"></circle>
+                      <circle cx="44" cy="44" r="36" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-dasharray="226" stroke-dashoffset="9" transform="rotate(-90 44 44)"></circle>
+                    </svg>
+                    <span class="score-value">98</span>
+                  </div>
+                  <div class="score-meta">
+                    <p class="score-label">Google PageSpeed Mobile &amp; Desktop</p>
+                    <p class="score-desc">Architettura pulita senza decine di plugin: apertura immediata anche sotto rete 4G.</p>
+                  </div>
+                </div>
+
+                <div class="audit-metrics">
+                  <div class="audit-metric">
+                    <span class="audit-metric-val">&lt; 1s</span>
+                    <span class="audit-metric-lbl">Caricamento pagina</span>
+                  </div>
+                  <div class="audit-metric">
+                    <span class="audit-metric-val">100%</span>
+                    <span class="audit-metric-lbl">Mobile-First</span>
+                  </div>
+                  <div class="audit-metric">
+                    <span class="audit-metric-val">0</span>
+                    <span class="audit-metric-lbl">Plugin fragili</span>
+                  </div>
+                </div>
+
+                <div class="audit-checklist">
+                  <div class="audit-check-item">
+                    <span class="check-icon" aria-hidden="true">✓</span>
+                    <span>Percorso guidato verso preventivo, telefono e WhatsApp</span>
+                  </div>
+                  <div class="audit-check-item">
+                    <span class="check-icon" aria-hidden="true">✓</span>
+                    <span>SEO tecnica locale pronta per Google e Maps</span>
+                  </div>
+                  <div class="audit-check-item">
+                    <span class="check-icon" aria-hidden="true">✓</span>
+                    <span>Dominio, hosting e codice intestati al 100% alla tua azienda</span>
+                  </div>
+                </div>
+              </div>
             </div>
+          </div>
         </div>
+
+        <!-- Strip di 4 Prove Verificabili -->
+        <ul class="proof-strip" aria-label="Garanzie principali del servizio">
+          <li class="proof-item">
+            <strong class="proof-title">PageSpeed 95+</strong>
+            <span class="proof-sub">Prestazioni native su smartphone e PC</span>
+          </li>
+          <li class="proof-item">
+            <strong class="proof-title">Consegna in 2–3 settimane</strong>
+            <span class="proof-sub">Piano lavori e scadenze definiti prima di iniziare</span>
+          </li>
+          <li class="proof-item">
+            <strong class="proof-title">Dominio 100% tuo</strong>
+            <span class="proof-sub">Nessun canone nascosto o vincolo di piattaforma</span>
+          </li>
+          <li class="proof-item">
+            <strong class="proof-title">Analisi iniziale gratuita</strong>
+            <span class="proof-sub">Valutazione concreta del tuo sito attuale senza impegno</span>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag" data-i18n-html="tag.about">&lt;chi-sono /&gt;</span>
-                <h2 class="section-title">
-                    <span data-i18n="about.title1">Dalle fondamenta in C++ alle</span>
-                    <span class="gradient-text" data-i18n="about.title2">architetture web moderne</span>
-                </h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p class="about-lead" data-i18n-html="about.lead">
-                        Ho iniziato scrivendo codice dove la performance è non negoziabile: <strong>software aziendali interni in C++ e C#</strong>,
-                        soluzioni che gestiscono flussi di lavoro critici e devono funzionare senza compromessi.
-                    </p>
-                    <p data-i18n-html="about.p1">
-                        Oggi porto quella stessa mentalità nel mondo web. Con <strong>HTML, CSS, JavaScript, TypeScript, PHP, SQL e MongoDB</strong> costruisco
-                        applicazioni dinamiche e full-stack che uniscono la solidità del backend
-                        alla reattività di un'interfaccia moderna.
-                    </p>
-                    <p data-i18n-html="about.p2">
-                        Il risultato? Software che non è solo "funzionante", ma <strong>robusto, manutenibile e pronto a scalare</strong>.
-                        Che sia un tool interno per 50 utenti o una piattaforma web per migliaia, il mio obiettivo resta lo stesso:
-                        consegnare codice di cui andare fieri.
-                    </p>
-                    <div class="about-highlights">
-                        <div class="highlight-item glass-card">
-                            <div class="highlight-icon">🏗️</div>
-                            <div>
-                                <h4 data-i18n="about.h1">Architetture Solide</h4>
-                                <p data-i18n="about.h1desc">Backend progettati per durare e crescere con il business</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item glass-card">
-                            <div class="highlight-icon">⚡</div>
-                            <div>
-                                <h4 data-i18n="about.h2">Performance Obsessed</h4>
-                                <p data-i18n="about.h2desc">Ottimizzazione a ogni livello, dal database all'UI</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item glass-card">
-                            <div class="highlight-icon">🔄</div>
-                            <div>
-                                <h4 data-i18n="about.h3">Desktop → Web</h4>
-                                <p data-i18n="about.h3desc">Migrazione e modernizzazione di sistemi legacy</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-visual reveal">
-                    <div class="terminal-window glass-card">
-                        <div class="terminal-header">
-                            <div class="code-dots">
-                                <span class="dot dot-red"></span>
-                                <span class="dot dot-yellow"></span>
-                                <span class="dot dot-green"></span>
-                            </div>
-                            <span class="terminal-title" data-i18n="terminal.title">~/chi-sono</span>
-                        </div>
-                        <div class="terminal-body">
-                            <div class="terminal-line">
-                                <span class="terminal-prompt">$</span>
-                                <span class="terminal-cmd">dev --info</span>
-                            </div>
-                            <div class="terminal-output">
-                                <span class="to-key">Focus</span>: Full-Stack Web Dev<br>
-                                <span class="to-key">Background</span>: C++/C# Enterprise<br>
-                                <span class="to-key">Approach</span>: Performance-first<br>
-                                <span class="to-key">Location</span>: Italia 🇮🇹<br>
-                                <span class="to-key">Mode</span>: <span class="to-val">Remote-ready</span><br>
-                                <span class="to-key">Status</span>: <span class="to-val available-tag">● Available</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- 2. PROBLEMI → SOLUZIONE -->
+    <section class="section section--subtle" id="soluzioni" aria-labelledby="soluzioni-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Problemi concreti, soluzioni misurabili</p>
+          <h2 id="soluzioni-title" class="section-title">
+            Perché molti siti aziendali non generano contatti — e cosa cambia con un approccio su misura
+          </h2>
+          <p class="section-lead">
+            Chi cerca un fornitore online decide in pochi secondi se fidarsi o passare al concorrente. Risolvere questi quattro punti fa la differenza tra un sito "parcheggiato" e uno strumento commerciale attivo.
+          </p>
         </div>
+
+        <div class="comparison-grid">
+          <article class="comparison-card" data-reveal>
+            <div class="comparison-before">
+              <span class="comparison-tag comparison-tag--problem">Il problema tipico</span>
+              <h3>Lento da aprire su smartphone</h3>
+              <p>Immagini non compresse e temi pesanti richiedono 5–8 secondi su rete mobile: oltre metà dei visitatori chiude prima ancora di leggere cosa fai.</p>
+            </div>
+            <div class="comparison-after">
+              <span class="comparison-tag comparison-tag--solution">La soluzione su misura</span>
+              <p><strong>Caricamento sotto il secondo:</strong> codice snello, grafica ottimizzata e layout progettato prima per smartphone e poi per desktop.</p>
+            </div>
+          </article>
+
+          <article class="comparison-card" data-reveal>
+            <div class="comparison-before">
+              <span class="comparison-tag comparison-tag--problem">Il problema tipico</span>
+              <h3>Immagine superata rispetto al valore reale</h3>
+              <p>Lavori con grande cura in showroom, in cantiere o in studio, ma il sito fermo a dieci anni fa trasmette trascuratezza a chi non ti conosce ancora.</p>
+            </div>
+            <div class="comparison-after">
+              <span class="comparison-tag comparison-tag--solution">La soluzione su misura</span>
+              <p><strong>Design editoriale credibile:</strong> estetica pulita, tipografia leggibile e foto valorizzate che rispecchiano la solidità della tua azienda.</p>
+            </div>
+          </article>
+
+          <article class="comparison-card" data-reveal>
+            <div class="comparison-before">
+              <span class="comparison-tag comparison-tag--problem">Il problema tipico</span>
+              <h3>Percorso verso il contatto confuso</h3>
+              <p>Testi autoreferenziali, numeri di telefono nascosti nel footer e moduli lunghi scoraggiano il cliente proprio quando è pronto a chiedere un preventivo.</p>
+            </div>
+            <div class="comparison-after">
+              <span class="comparison-tag comparison-tag--solution">La soluzione su misura</span>
+              <p><strong>Struttura orientata alla conversione:</strong> servizi spiegati con chiarezza, prove di affidabilità e inviti all'azione diretti su form e WhatsApp.</p>
+            </div>
+          </article>
+
+          <article class="comparison-card" data-reveal>
+            <div class="comparison-before">
+              <span class="comparison-tag comparison-tag--problem">Il problema tipico</span>
+              <h3>WordPress pieno di plugin che si rompono</h3>
+              <p>Aggiornamenti continui, conflitti tra estensioni, vulnerabilità di sicurezza e siti bloccati da un giorno all'altro proprio nei periodi di maggior lavoro.</p>
+            </div>
+            <div class="comparison-after">
+              <span class="comparison-tag comparison-tag--solution">La soluzione su misura</span>
+              <p><strong>Architettura moderna e stabile:</strong> niente dipendenze inutili; se ti serve gestire testi o foto in autonomia, integriamo un pannello semplice e sicuro.</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- TECH STACK -->
-    <section class="section stack" id="stack">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag" data-i18n-html="tag.stack">&lt;tech-stack /&gt;</span>
-                <h2 class="section-title">
-                    <span data-i18n="stack.title1">Gli strumenti con cui</span>
-                    <span class="gradient-text" data-i18n="stack.title2">costruisco soluzioni</span>
-                </h2>
-                <p class="section-subtitle" data-i18n="stack.subtitle">Un ecosistema completo, dal basso livello all'interfaccia utente.</p>
-            </div>
-            <div class="stack-grid">
-                <div class="stack-card reveal glass-card" data-tilt>
-                    <div class="stack-icon-wrap">
-                        <img class="stack-icon" src="images/python.png" alt="Python" loading="lazy">
-                    </div>
-                    <h3>Python</h3>
-                    <p data-i18n="stack.python">Scripting, automazione, data analysis e sviluppo backend con framework moderni.</p>
-                    <div class="stack-level">
-                        <div class="level-bar"><div class="level-fill" data-width="88"></div></div>
-                        <span>Advanced</span>
-                    </div>
-                </div>
-
-                <div class="stack-card reveal glass-card" data-tilt>
-                    <div class="stack-icon-wrap">
-                        <img class="stack-icon" src="images/cplusplus.png" alt="C++" loading="lazy">
-                    </div>
-                    <h3>C++</h3>
-                    <p data-i18n="stack.cpp">Fondamenta solide per software desktop ad alte prestazioni e tool critici.</p>
-                    <div class="stack-level">
-                        <div class="level-bar"><div class="level-fill" data-width="85"></div></div>
-                        <span>Advanced</span>
-                    </div>
-                </div>
-
-                <div class="stack-card reveal glass-card" data-tilt>
-                    <div class="stack-icon-wrap">
-                        <img class="stack-icon" src="images/dotnet.png" alt=".NET Core" loading="lazy">
-                    </div>
-                    <h3>.NET Core</h3>
-                    <p data-i18n="stack.dotnet">Framework di riferimento per API REST, microservizi e applicazioni cross-platform.</p>
-                    <div class="stack-level">
-                        <div class="level-bar"><div class="level-fill" data-width="93"></div></div>
-                        <span>Expert</span>
-                    </div>
-                </div>
-
-                <div class="stack-card reveal glass-card" data-tilt>
-                    <div class="stack-icon-wrap">
-                        <img class="stack-icon" src="images/html5.png" alt="HTML / CSS" loading="lazy">
-                    </div>
-                    <h3>HTML / CSS</h3>
-                    <p data-i18n="stack.html">Struttura semantica e design responsive. Animazioni CSS, Flexbox, Grid e glassmorphism.</p>
-                    <div class="stack-level">
-                        <div class="level-bar"><div class="level-fill" data-width="92"></div></div>
-                        <span>Expert</span>
-                    </div>
-                </div>
-
-                <div class="stack-card reveal glass-card" data-tilt>
-                    <div class="stack-icon-wrap">
-                        <img class="stack-icon" src="images/javascript.png" alt="JavaScript" loading="lazy">
-                    </div>
-                    <h3>JavaScript / TypeScript</h3>
-                    <p data-i18n="stack.js">Logica frontend e backend. ES6+, DOM API, async/await e tipizzazione forte con TS.</p>
-                    <div class="stack-level">
-                        <div class="level-bar"><div class="level-fill" data-width="90"></div></div>
-                        <span>Expert</span>
-                    </div>
-                </div>
-
-                <div class="stack-card reveal glass-card" data-tilt>
-                    <div class="stack-icon-wrap">
-                        <img class="stack-icon" src="images/php.png" alt="PHP / MySQL" loading="lazy">
-                    </div>
-                    <h3>PHP / MySQL</h3>
-                    <p data-i18n="stack.php">Backend server-side, query SQL, gestione database relazionali e API RESTful.</p>
-                    <div class="stack-level">
-                        <div class="level-bar"><div class="level-fill" data-width="85"></div></div>
-                        <span>Advanced</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="stack-extras reveal">
-                <h3 class="extras-title" data-i18n="stack.extras">Anche nel mio toolkit</h3>
-                <div class="extras-tags">
-                    <span class="extra-tag">MongoDB</span>
-                    <span class="extra-tag">SQL Server</span>
-                    <span class="extra-tag">REST API</span>
-                    <span class="extra-tag">Node.js</span>
-                    <span class="extra-tag">Git</span>
-                    <span class="extra-tag">Docker</span>
-                    <span class="extra-tag">.NET Core</span>
-                    <span class="extra-tag">React</span>
-                    <span class="extra-tag">Responsive Design</span>
-                    <span class="extra-tag">SEO</span>
-                    <span class="extra-tag">CI/CD</span>
-                    <span class="extra-tag">Clean Architecture</span>
-                </div>
-            </div>
+    <!-- 2B. DATI, BENCHMARK & IMPATTO MISURABILE (#dati) -->
+    <section class="section" id="dati" aria-labelledby="dati-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Impatto misurabile · Dati e benchmark</p>
+          <h2 id="dati-title" class="section-title">
+            Quanto incide davvero un sito moderno sui risultati di un'azienda?
+          </h2>
+          <p class="section-lead">
+            A parità di territorio e qualità del lavoro, la differenza tra non avere un sito, averne uno lento o presentarsi con una vetrina moderna si riflette subito su fiducia, permanenza e numero di richieste ricevute.
+          </p>
         </div>
+
+        <div class="charts-grid">
+          <!-- Card 1: Confronto 3 Scenari PMI con tab interattivo -->
+          <article class="chart-card" data-reveal>
+            <div class="chart-card-head">
+              <span class="chart-kicker">Confronto 3 scenari PMI</span>
+              <h3>Aziende simili a confronto: stesso mercato, presenza web diversa</h3>
+              <p class="chart-subtitle">Seleziona una metrica per confrontare il rendimento medio tra tre livelli di presenza online.</p>
+            </div>
+
+            <div class="benchmark-tabs" role="tablist" aria-label="Metriche di confronto tra scenari PMI">
+              <button
+                type="button"
+                class="benchmark-tab"
+                id="tab-contatti"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-contatti"
+                tabindex="0"
+              >
+                Richieste ogni 100 ricerche
+              </button>
+              <button
+                type="button"
+                class="benchmark-tab"
+                id="tab-permanenza"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-permanenza"
+                tabindex="-1"
+              >
+                Utenti che restano oltre 10s
+              </button>
+              <button
+                type="button"
+                class="benchmark-tab"
+                id="tab-fiducia"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-fiducia"
+                tabindex="-1"
+              >
+                Affidabilità percepita
+              </button>
+            </div>
+
+            <!-- Pannello 1: Richieste ogni 100 ricerche (attivo di default) -->
+            <div
+              class="benchmark-panel"
+              id="panel-contatti"
+              role="tabpanel"
+              aria-labelledby="tab-contatti"
+            >
+              <div class="panel-meta">
+                <p class="panel-metric-title">Richieste di contatto / preventivo ogni 100 ricerche locali qualificate</p>
+                <span class="panel-badge">Modello indicativo PMI locali</span>
+              </div>
+
+              <div class="bar-list">
+                <div class="bar-row">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Senza sito web</span>
+                      <span class="bar-sub">Solo scheda Google / passaparola</span>
+                    </div>
+                    <span class="bar-value bar-value--neutral">1–2 richieste</span>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--neutral" style="--bar-w: 18%;"></span>
+                  </div>
+                </div>
+
+                <div class="bar-row">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Sito datato / lento</span>
+                      <span class="bar-sub">Caricamento oltre 5s da smartphone</span>
+                    </div>
+                    <span class="bar-value bar-value--warn">2–3 richieste</span>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--warn" style="--bar-w: 25%;"></span>
+                  </div>
+                </div>
+
+                <div class="bar-row bar-row--highlight">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Sito moderno su misura</span>
+                      <span class="bar-sub">Sotto 1s, mobile-first, CTA chiare</span>
+                    </div>
+                    <div class="bar-value-group">
+                      <span class="bar-delta">fino a 5× più contatti</span>
+                      <span class="bar-value bar-value--brand">8–12 richieste</span>
+                    </div>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--brand" style="--bar-w: 92%;"></span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="panel-takeaway">
+                Chi cerca un fornitore in zona confronta in media 3–4 risultati: una struttura chiara orientata al preventivo intercetta contatti che altrimenti finiscono ai concorrenti.
+              </p>
+            </div>
+
+            <!-- Pannello 2: Permanenza > 10s -->
+            <div
+              class="benchmark-panel"
+              id="panel-permanenza"
+              role="tabpanel"
+              aria-labelledby="tab-permanenza"
+              hidden
+            >
+              <div class="panel-meta">
+                <p class="panel-metric-title">Visitatori da smartphone che restano oltre 10 secondi</p>
+                <span class="panel-badge">Simulazione UX mobile</span>
+              </div>
+
+              <div class="bar-list">
+                <div class="bar-row">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Senza sito web</span>
+                      <span class="bar-sub">Solo scheda Google senza pagine servizi</span>
+                    </div>
+                    <span class="bar-value bar-value--neutral">25%</span>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--neutral" style="--bar-w: 25%;"></span>
+                  </div>
+                </div>
+
+                <div class="bar-row">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Sito datato / lento</span>
+                      <span class="bar-sub">Caricamento oltre 5s e layout non mobile</span>
+                    </div>
+                    <span class="bar-value bar-value--warn">42%</span>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--warn" style="--bar-w: 42%;"></span>
+                  </div>
+                </div>
+
+                <div class="bar-row bar-row--highlight">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Sito moderno su misura</span>
+                      <span class="bar-sub">Apertura sotto 1s e gerarchia leggibile</span>
+                    </div>
+                    <div class="bar-value-group">
+                      <span class="bar-delta">+46 pt</span>
+                      <span class="bar-value bar-value--brand">88%</span>
+                    </div>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--brand" style="--bar-w: 88%;"></span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="panel-takeaway">
+                La velocità di apertura decide se il potenziale cliente legge davvero cosa offri oppure torna subito indietro sui risultati di Google.
+              </p>
+            </div>
+
+            <!-- Pannello 3: Affidabilità percepita -->
+            <div
+              class="benchmark-panel"
+              id="panel-fiducia"
+              role="tabpanel"
+              aria-labelledby="tab-fiducia"
+              hidden
+            >
+              <div class="panel-meta">
+                <p class="panel-metric-title">Percezione di solidità e affidabilità aziendale al primo contatto</p>
+                <span class="panel-badge">Simulazione credibilità B2B</span>
+              </div>
+
+              <div class="bar-list">
+                <div class="bar-row">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Senza sito web</span>
+                      <span class="bar-sub">Nessuna vetrina aziendale ufficiale</span>
+                    </div>
+                    <span class="bar-value bar-value--neutral">30%</span>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--neutral" style="--bar-w: 30%;"></span>
+                  </div>
+                </div>
+
+                <div class="bar-row">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Sito datato / lento</span>
+                      <span class="bar-sub">Immagine vecchia e testi poco chiari</span>
+                    </div>
+                    <span class="bar-value bar-value--warn">45%</span>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--warn" style="--bar-w: 45%;"></span>
+                  </div>
+                </div>
+
+                <div class="bar-row bar-row--highlight">
+                  <div class="bar-row-head">
+                    <div class="bar-label-group">
+                      <span class="bar-label">Sito moderno su misura</span>
+                      <span class="bar-sub">Design editoriale curato e prove concrete</span>
+                    </div>
+                    <div class="bar-value-group">
+                      <span class="bar-delta">+47 pt</span>
+                      <span class="bar-value bar-value--brand">92%</span>
+                    </div>
+                  </div>
+                  <div class="bar-track" aria-hidden="true">
+                    <span class="bar-fill bar-fill--brand" style="--bar-w: 92%;"></span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="panel-takeaway">
+                Un'immagine digitale ordinata e professionale mette l'azienda alla pari dei competitor più strutturati e rafforza il valore percepito del preventivo.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: Grafico SVG Tempo di caricamento vs Rischio abbandono (Benchmark Google) -->
+          <article class="chart-card" data-reveal>
+            <div class="chart-card-head">
+              <span class="chart-kicker">Benchmark Google · Rete Mobile</span>
+              <h3>Tempo di caricamento da smartphone vs Rischio abbandono</h3>
+              <p class="chart-subtitle">Aumento della probabilità che un visitatore chiuda la pagina all'aumentare dei secondi di attesa.</p>
+            </div>
+
+            <div class="svg-chart-wrap">
+              <svg
+                class="bounce-chart-svg"
+                viewBox="0 0 540 284"
+                role="img"
+                aria-label="Grafico benchmark Google: aumento del rischio abbandono da smartphone in base al tempo di caricamento. 1 secondo base 0 percento (target sito moderno), 3 secondi più 32 percento, 5 secondi più 90 percento, oltre 6 secondi più 106 percento."
+              >
+                <defs>
+                  <linearGradient id="bounce-area-grad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#1B365D" stop-opacity="0.12" />
+                    <stop offset="100%" stop-color="#1B365D" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Linee guida orizzontali -->
+                <g stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4">
+                  <line x1="56" y1="38" x2="518" y2="38" />
+                  <line x1="56" y1="83" x2="518" y2="83" />
+                  <line x1="56" y1="128" x2="518" y2="128" />
+                  <line x1="56" y1="173" x2="518" y2="173" />
+                </g>
+                <line x1="56" y1="218" x2="518" y2="218" stroke="#94A3B8" stroke-width="1.5" />
+
+                <!-- Etichette asse Y -->
+                <g fill="#526071" font-size="11" font-family="Inter, system-ui, sans-serif" text-anchor="end">
+                  <text x="48" y="42">+120%</text>
+                  <text x="48" y="87">+90%</text>
+                  <text x="48" y="132">+60%</text>
+                  <text x="48" y="177">+30%</text>
+                  <text x="48" y="222">0%</text>
+                </g>
+
+                <!-- Area soffusa sotto curva -->
+                <path
+                  d="M 115 208 C 165 204, 195 186, 230 170 C 275 148, 305 104, 345 83 C 385 62, 420 61, 460 59 L 460 218 L 115 218 Z"
+                  fill="url(#bounce-area-grad)"
+                />
+
+                <!-- Colonne verticali -->
+                <g class="bounce-cols">
+                  <rect class="bounce-col" x="83" y="206" width="64" height="12" rx="4" fill="#0F766E" />
+                  <rect class="bounce-col" x="198" y="170" width="64" height="48" rx="6" fill="#64748B" />
+                  <rect class="bounce-col" x="313" y="83" width="64" height="135" rx="6" fill="#D97706" />
+                  <rect class="bounce-col" x="428" y="59" width="64" height="159" rx="6" fill="#B91C1C" />
+                </g>
+
+                <!-- Curva di tendenza + punti -->
+                <path
+                  d="M 115 206 C 165 202, 195 186, 230 170 C 275 148, 305 104, 345 83 C 385 62, 420 61, 460 59"
+                  fill="none"
+                  stroke="#1B365D"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+                <circle cx="115" cy="206" r="5" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5" />
+                <circle cx="230" cy="170" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2.5" />
+                <circle cx="345" cy="83" r="5" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5" />
+                <circle cx="460" cy="59" r="5" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2.5" />
+
+                <!-- Badge Target ideale su 1s -->
+                <rect x="68" y="156" width="94" height="22" rx="11" fill="#E6F7F5" stroke="#0F766E" stroke-width="1" />
+                <text x="115" y="171" fill="#0F766E" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, system-ui, sans-serif" text-anchor="middle">Target ideale</text>
+
+                <!-- Valori sopra le colonne -->
+                <text x="115" y="195" fill="#0F766E" font-size="12" font-weight="700" font-family="Plus Jakarta Sans, system-ui, sans-serif" text-anchor="middle">Base (0%)</text>
+                <text x="230" y="156" fill="#334155" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, system-ui, sans-serif" text-anchor="middle">+32%</text>
+                <text x="345" y="69" fill="#B45309" font-size="13" font-weight="800" font-family="Plus Jakarta Sans, system-ui, sans-serif" text-anchor="middle">+90%</text>
+                <text x="460" y="45" fill="#B91C1C" font-size="13" font-weight="800" font-family="Plus Jakarta Sans, system-ui, sans-serif" text-anchor="middle">+106%</text>
+
+                <!-- Etichette asse X -->
+                <g font-family="Plus Jakarta Sans, system-ui, sans-serif" text-anchor="middle">
+                  <text x="115" y="241" fill="#0F766E" font-size="13" font-weight="800">1s</text>
+                  <text x="230" y="241" fill="#334155" font-size="13" font-weight="700">3s</text>
+                  <text x="345" y="241" fill="#B45309" font-size="13" font-weight="700">5s</text>
+                  <text x="460" y="241" fill="#B91C1C" font-size="13" font-weight="700">oltre 6s</text>
+                </g>
+                <g fill="#526071" font-size="11" font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+                  <text x="115" y="259">Sito moderno</text>
+                  <text x="230" y="259">Soglia critica</text>
+                  <text x="345" y="259">Sito lento</text>
+                  <text x="460" y="259">Sito datato</text>
+                </g>
+              </svg>
+            </div>
+
+            <p class="chart-key-note">
+              Passare da 1 a 5 secondi di caricamento <strong>quasi raddoppia la probabilità</strong> che il cliente chiuda la pagina prima ancora di vedere cosa fai.
+            </p>
+          </article>
+        </div>
+
+        <!-- Fascia Inferiore: 3 Donut Chart SVG (Benchmark Pubblici di Settore) -->
+        <div class="donuts-grid" aria-label="Indicatori benchmark pubblici di settore">
+          <article class="donut-card" data-reveal>
+            <div class="donut-ring">
+              <svg
+                viewBox="0 0 100 100"
+                width="88"
+                height="88"
+                role="img"
+                aria-label="75 percento degli utenti giudica l'affidabilità di un'azienda dalla qualità del suo sito web"
+              >
+                <circle class="donut-track" cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="9" />
+                <circle
+                  class="donut-progress"
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="none"
+                  stroke="#1B365D"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                  stroke-dasharray="251.33"
+                  stroke-dashoffset="62.83"
+                  transform="rotate(-90 50 50)"
+                />
+              </svg>
+              <span class="donut-value donut-value--brand" aria-hidden="true">75%</span>
+            </div>
+            <div class="donut-copy">
+              <p class="donut-desc">Giudica l'affidabilità di un'azienda dalla qualità del suo sito web</p>
+              <span class="donut-source">Fonte: Stanford Web Credibility Research</span>
+            </div>
+          </article>
+
+          <article class="donut-card" data-reveal>
+            <div class="donut-ring">
+              <svg
+                viewBox="0 0 100 100"
+                width="88"
+                height="88"
+                role="img"
+                aria-label="53 percento degli utenti abbandona una pagina mobile se impiega più di 3 secondi a caricarsi"
+              >
+                <circle class="donut-track" cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="9" />
+                <circle
+                  class="donut-progress"
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="none"
+                  stroke="#D97706"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                  stroke-dasharray="251.33"
+                  stroke-dashoffset="118.12"
+                  transform="rotate(-90 50 50)"
+                />
+              </svg>
+              <span class="donut-value donut-value--warn" aria-hidden="true">53%</span>
+            </div>
+            <div class="donut-copy">
+              <p class="donut-desc">Abbandona una pagina mobile se impiega più di 3 secondi a caricarsi</p>
+              <span class="donut-source">Fonte: Google / Think with Google</span>
+            </div>
+          </article>
+
+          <article class="donut-card" data-reveal>
+            <div class="donut-ring">
+              <svg
+                viewBox="0 0 100 100"
+                width="88"
+                height="88"
+                role="img"
+                aria-label="88 percento degli utenti difficilmente torna su un sito dopo una cattiva esperienza di navigazione"
+              >
+                <circle class="donut-track" cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="9" />
+                <circle
+                  class="donut-progress"
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="none"
+                  stroke="#0F766E"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                  stroke-dasharray="251.33"
+                  stroke-dashoffset="30.16"
+                  transform="rotate(-90 50 50)"
+                />
+              </svg>
+              <span class="donut-value donut-value--teal" aria-hidden="true">88%</span>
+            </div>
+            <div class="donut-copy">
+              <p class="donut-desc">Difficilmente torna su un sito dopo una cattiva esperienza di navigazione</p>
+              <span class="donut-source">Fonte: Benchmark UX Mobile</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Nota Metodologica & Mini-CTA -->
+        <div class="data-footer" data-reveal>
+          <p class="data-footnote">
+            <strong>Nota sui dati:</strong> le percentuali di velocità, abbandono e credibilità derivano da benchmark pubblici di settore (Google / Think with Google, Stanford Web Credibility Research); il confronto tra scenari PMI rappresenta una simulazione indicativa su 100 ricerche locali qualificate e può variare per settore e territorio.
+          </p>
+          <a href="#contatti" class="btn btn-secondary btn-sm data-cta" data-select-package="analisi">
+            Vuoi sapere come performa oggi il tuo sito? Richiedi l'analisi gratuita →
+          </a>
+        </div>
+      </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section projects" id="projects">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag" data-i18n-html="tag.projects">&lt;progetti /&gt;</span>
-                <h2 class="section-title">
-                    <span data-i18n="projects.title1">Soluzioni reali,</span>
-                    <span class="gradient-text" data-i18n="projects.title2">risultati misurabili</span>
-                </h2>
-            </div>
-            <div class="projects-grid reveal">
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <div class="project-placeholder"><span>📦</span></div>
-                        <div class="project-overlay">
-                            <div class="project-overlay-content">
-                                <span class="project-type">Full-Stack</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title" data-i18n="projects.inv.title">Gestione Inventario</h3>
-                        <p class="project-desc" data-i18n="projects.inv.desc">
-                            Sistema completo per la gestione dell'inventario aziendale. Tracciamento prodotti,
-                            movimentazioni di magazzino e reportistica integrata per ottimizzare i flussi logistici.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">PHP</span>
-                            <span class="tag">Full-Stack</span>
-                            <span class="tag">Database</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/loscai/Progetto-gestione-inventario" class="project-link-btn" target="_blank" rel="noopener noreferrer">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <div class="project-placeholder"><span>🏆</span></div>
-                        <div class="project-overlay">
-                            <div class="project-overlay-content">
-                                <span class="project-type">C# .NET</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title" data-i18n="projects.tourn.title">Realizzatore di Tornei</h3>
-                        <p class="project-desc" data-i18n="projects.tourn.desc">
-                            Applicazione desktop in C# per la creazione e gestione di tornei.
-                            Generazione automatica di bracket, gestione partecipanti e tracciamento risultati in tempo reale.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">C#</span>
-                            <span class="tag">.NET</span>
-                            <span class="tag">Desktop</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/loscai/realizzatore-di-tornei" class="project-link-btn" target="_blank" rel="noopener noreferrer">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <div class="project-placeholder"><span>📈</span></div>
-                        <div class="project-overlay">
-                            <div class="project-overlay-content">
-                                <span class="project-type">Python</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Market Tracker</h3>
-                        <p class="project-desc" data-i18n="projects.market.desc">
-                            Tool per il tracciamento e l'analisi di dati di mercato.
-                            Raccolta automatizzata, elaborazione e visualizzazione di trend per supportare decisioni data-driven.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Data Analysis</span>
-                            <span class="tag">Automation</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/loscai/MARKET-TRACKER" class="project-link-btn" target="_blank" rel="noopener noreferrer">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- 3. CONCEPT & PROGETTI DIMOSTRATIVI LOCALI -->
+    <section class="section section--subtle" id="progetti" aria-labelledby="progetti-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Esempi di struttura &amp; direzione visiva</p>
+          <h2 id="progetti-title" class="section-title">
+            Concept settoriali pensati per le realtà del territorio
+          </h2>
+          <p class="section-lead">
+            Tre progetti dimostrativi realizzati su misura per i settori chiave tra Cantù, Como e la Brianza: mostrano in concreto come impostare gerarchia, design e percorsi di contatto per ottenere richieste reali.
+          </p>
         </div>
+
+        <div class="projects-grid">
+          <!-- Concept 1: Atelier Brianza Arredi -->
+          <article class="project-card" data-reveal>
+            <div class="browser-mockup mockup--arredo" role="group" aria-label="Anteprima concept web Atelier Brianza Arredi">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-address">atelierbrianza.it</span>
+              </div>
+              <div class="mockup-screen">
+                <div class="mockup-nav">
+                  <span class="mockup-logo">ATELIER BRIANZA</span>
+                  <span class="mockup-cta-pill">Showroom Cantù</span>
+                </div>
+                <div class="mockup-hero">
+                  <span class="mockup-kicker">Arredi su misura dal 1978</span>
+                  <p class="mockup-h">Cucine e living progettati sul tuo spazio.</p>
+                  <div class="mockup-actions">
+                    <span class="mockup-btn">Prenota consulenza</span>
+                    <span class="mockup-link">Collezioni →</span>
+                  </div>
+                </div>
+                <div class="mockup-cards-row" aria-hidden="true">
+                  <div class="mockup-tile">
+                    <svg viewBox="0 0 120 44" class="mockup-svg">
+                      <rect x="0" y="0" width="120" height="44" rx="4" fill="#EFEAE2" />
+                      <rect x="10" y="18" width="66" height="18" rx="2" fill="#8C6D4F" />
+                      <rect x="82" y="10" width="28" height="26" rx="2" fill="#C9B79C" />
+                    </svg>
+                    <span>Cucine &amp; Materiali</span>
+                  </div>
+                  <div class="mockup-tile">
+                    <svg viewBox="0 0 120 44" class="mockup-svg">
+                      <rect x="0" y="0" width="120" height="44" rx="4" fill="#E9E4DC" />
+                      <circle cx="34" cy="22" r="11" fill="#A68A6D" />
+                      <rect x="54" y="14" width="54" height="6" rx="2" fill="#5C4A38" />
+                      <rect x="54" y="24" width="38" height="5" rx="2" fill="#9E8B78" />
+                    </svg>
+                    <span>Progetto 3D &amp; Posa</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge--brand">Concept Settoriale</span>
+                <span class="project-sector">Arredamento &amp; Showroom · Cantù / Meda</span>
+              </div>
+              <h3>Atelier Brianza Arredi</h3>
+              <p class="project-problem">
+                <strong>Problema risolto:</strong> cataloghi PDF pesanti e siti confusionari che non spingono il cliente a fissare un appuntamento in showroom.
+              </p>
+              <ul class="project-points">
+                <li>Galleria realizzazioni leggera divisa per ambiente e finitura</li>
+                <li>Scheda prenotazione visita in showroom in meno di 30 secondi</li>
+                <li>Predisposizione per visualizzazione finiture e configuratore 3D</li>
+              </ul>
+              <a href="#contatti" class="btn btn-secondary btn-full project-cta" data-select-package="business">
+                Richiedi un progetto simile
+              </a>
+            </div>
+          </article>
+
+          <!-- Concept 2: EdilCom Costruzioni -->
+          <article class="project-card" data-reveal>
+            <div class="browser-mockup mockup--edilizia" role="group" aria-label="Anteprima concept web EdilCom Costruzioni">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-address">edilcom-como.it</span>
+              </div>
+              <div class="mockup-screen">
+                <div class="mockup-nav">
+                  <span class="mockup-logo">EDILCOM</span>
+                  <span class="mockup-cta-pill">Sopralluogo</span>
+                </div>
+                <div class="mockup-hero">
+                  <span class="mockup-kicker">Impresa edile · Como &amp; Brianza</span>
+                  <p class="mockup-h">Ristrutturazioni chiavi in mano con tempi certi.</p>
+                  <div class="mockup-actions">
+                    <span class="mockup-btn">Richiedi preventivo</span>
+                    <span class="mockup-link">Cantieri →</span>
+                  </div>
+                </div>
+                <div class="mockup-cards-row" aria-hidden="true">
+                  <div class="mockup-tile">
+                    <svg viewBox="0 0 120 44" class="mockup-svg">
+                      <rect x="0" y="0" width="120" height="44" rx="4" fill="#EBF0F5" />
+                      <polygon points="14,34 42,12 70,34" fill="#1B365D" />
+                      <rect x="78" y="14" width="28" height="20" rx="2" fill="#D97706" />
+                    </svg>
+                    <span>Prima &amp; Dopo</span>
+                  </div>
+                  <div class="mockup-tile">
+                    <svg viewBox="0 0 120 44" class="mockup-svg">
+                      <rect x="0" y="0" width="120" height="44" rx="4" fill="#EBF0F5" />
+                      <rect x="12" y="12" width="44" height="20" rx="3" fill="#334155" />
+                      <rect x="64" y="15" width="42" height="5" rx="2" fill="#1B365D" />
+                      <rect x="64" y="24" width="30" height="5" rx="2" fill="#64748B" />
+                    </svg>
+                    <span>Certificazioni &amp; SOA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge--brand">Concept Settoriale</span>
+                <span class="project-sector">Edilizia &amp; Ristrutturazioni · Como / Brianza</span>
+              </div>
+              <h3>EdilCom Costruzioni</h3>
+              <p class="project-problem">
+                <strong>Problema risolto:</strong> imprese solide sul campo ma invisibili su Google o con siti poco chiari che generano richieste fuori target.
+              </p>
+              <ul class="project-points">
+                <li>Schede cantiere chiare con interventi svolti, zona e foto leggere</li>
+                <li>Modulo qualificato per filtrare sopralluoghi e ristrutturazioni reali</li>
+                <li>SEO locale mirata per ricerche su Como, Cantù e provincia</li>
+              </ul>
+              <a href="#contatti" class="btn btn-secondary btn-full project-cta" data-select-package="vetrina">
+                Richiedi un progetto simile
+              </a>
+            </div>
+          </article>
+
+          <!-- Concept 3: Villa Lario Hospitality -->
+          <article class="project-card" data-reveal>
+            <div class="browser-mockup mockup--hospitality" role="group" aria-label="Anteprima concept web Villa Lario Hospitality">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-address">villalario.it</span>
+              </div>
+              <div class="mockup-screen">
+                <div class="mockup-nav">
+                  <span class="mockup-logo">VILLA LARIO</span>
+                  <span class="mockup-cta-pill">IT · EN</span>
+                </div>
+                <div class="mockup-hero">
+                  <span class="mockup-kicker">Boutique B&amp;B · Lago di Como</span>
+                  <p class="mockup-h">Prenota diretto vista lago, miglior tariffa garantita.</p>
+                  <div class="mockup-actions">
+                    <span class="mockup-btn">Verifica date</span>
+                    <span class="mockup-link">Le suite →</span>
+                  </div>
+                </div>
+                <div class="mockup-cards-row" aria-hidden="true">
+                  <div class="mockup-tile">
+                    <svg viewBox="0 0 120 44" class="mockup-svg">
+                      <rect x="0" y="0" width="120" height="44" rx="4" fill="#E6F2F5" />
+                      <path d="M0 30 Q30 22 60 30 T120 28 L120 44 L0 44 Z" fill="#0F766E" opacity="0.8" />
+                      <circle cx="92" cy="14" r="6" fill="#E0B46C" />
+                    </svg>
+                    <span>Suite Vista Lago</span>
+                  </div>
+                  <div class="mockup-tile">
+                    <svg viewBox="0 0 120 44" class="mockup-svg">
+                      <rect x="0" y="0" width="120" height="44" rx="4" fill="#F4EFE6" />
+                      <rect x="12" y="13" width="96" height="8" rx="3" fill="#0F766E" />
+                      <rect x="12" y="25" width="60" height="6" rx="2" fill="#94A3B8" />
+                    </svg>
+                    <span>Booking Diretto 0%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge--brand">Concept Settoriale</span>
+                <span class="project-sector">Hotel &amp; Boutique B&amp;B · Lago di Como</span>
+              </div>
+              <h3>Villa Lario Hospitality</h3>
+              <p class="project-problem">
+                <strong>Problema risolto:</strong> forte dipendenza dai portali OTA (commissioni fino al 18%) a causa di un sito proprietario lento e scomodo da mobile.
+              </p>
+              <ul class="project-points">
+                <li>Esperienza bilingue IT/EN immediata per ospiti italiani ed esteri</li>
+                <li>Richiesta disponibilità e integrazione booking diretto in primo piano</li>
+                <li>Galleria camere ad alta resa visiva ma leggerissima su rete mobile</li>
+              </ul>
+              <a href="#contatti" class="btn btn-secondary btn-full project-cta" data-select-package="custom3d">
+                Richiedi un progetto simile
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag" data-i18n-html="tag.contact">&lt;contatti /&gt;</span>
-                <h2 class="section-title">
-                    <span data-i18n="contact.title1">Hai un progetto in mente?</span>
-                    <span class="gradient-text" data-i18n="contact.title2">Costruiamolo insieme.</span>
-                </h2>
-                <p class="section-subtitle" data-i18n="contact.subtitle">
-                    Cerchi uno sviluppatore web affidabile per una collaborazione a lungo termine o un progetto specifico?
-                    Scrivimi — rispondo entro 24 ore.
-                </p>
+    <!-- 4. BOX LABORATORIO 3D & COLLABORAZIONI PER AGENZIE -->
+    <section class="section section--dark" id="agenzie" aria-labelledby="agenzie-title">
+      <div class="container">
+        <div class="agency-box" data-reveal>
+          <div class="agency-content">
+            <p class="section-eyebrow">Per agenzie web, software house &amp; brand di design</p>
+            <h2 id="agenzie-title" class="section-title">
+              Laboratorio 3D &amp; Collaborazioni Tecniche
+            </h2>
+            <p class="agency-lead">
+              Affianco agenzie creative, studi di comunicazione e aziende manifatturiere nello sviluppo frontend avanzato in white-label e nella creazione di vetrine o configuratori Web 3D leggeri — sempre progettati con fallback fluido su smartphone per non sacrificare mai la velocità.
+            </p>
+            <ul class="tech-pills" aria-label="Competenze tecniche per agenzie e progetti custom">
+              <li>React &amp; Next.js</li>
+              <li>TypeScript</li>
+              <li>WebGL / Three.js Ottimizzato</li>
+              <li>Interfacce &amp; Design System</li>
+              <li>Performance &amp; Core Web Vitals</li>
+            </ul>
+            <!-- TODO Go-Live: aggiungere link a https://3d.christiancolombo.dev -->
+            <div class="agency-links">
+              <a href="#contatti" class="btn btn-on-dark" data-select-package="agenzia">
+                Proponi una collaborazione
+              </a>
+              <a href="https://github.com/loscai" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">
+                Esplora GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/christian-colombo-783b6a262/" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">
+                Profilo LinkedIn
+              </a>
             </div>
-            <div class="contact-grid">
-                <div class="contact-info reveal">
-                    <div class="contact-item glass-card">
-                        <div class="contact-icon">📧</div>
-                        <div>
-                            <h4>Email</h4>
-                            <a href="mailto:christiancolombo2k5@gmail.com">christiancolombo2k5@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-item glass-card">
-                        <div class="contact-icon">💼</div>
-                        <div>
-                            <h4 data-i18n="contact.mode">Modalità</h4>
-                            <p data-i18n="contact.modeDesc">Full-remote · Freelance · Contratto</p>
-                        </div>
-                    </div>
-                    <div class="contact-item glass-card">
-                        <div class="contact-icon">⏱️</div>
-                        <div>
-                            <h4 data-i18n="contact.response">Risposta</h4>
-                            <p data-i18n="contact.responseDesc">Entro 24 ore lavorative</p>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/loscai" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/christian-colombo-783b6a262/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <form class="contact-form glass-card" id="contact-form">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="name" data-i18n="form.name">Nome</label>
-                            <input type="text" id="name" name="name" placeholder="Il tuo nome" data-i18n-placeholder="form.namePh" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" data-i18n="form.email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="la-tua@email.com" data-i18n-placeholder="form.emailPh" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject" data-i18n="form.subject">Di cosa hai bisogno?</label>
-                        <select id="subject" name="subject" required>
-                            <option value="" disabled selected data-i18n="form.selectDefault">Seleziona un'opzione</option>
-                            <option value="webapp" data-i18n="form.optWebapp">Applicazione Web</option>
-                            <option value="desktop" data-i18n="form.optDesktop">Software Desktop</option>
-                            <option value="api" data-i18n="form.optApi">API / Backend</option>
-                            <option value="migration" data-i18n="form.optMigration">Migrazione Legacy</option>
-                            <option value="consulting" data-i18n="form.optConsulting">Consulenza Tecnica</option>
-                            <option value="other" data-i18n="form.optOther">Altro</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message" data-i18n="form.message">Raccontami del tuo progetto</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Budget indicativo, tempistiche, dettagli tecnici..." data-i18n-placeholder="form.messagePh" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-full">
-                        <span data-i18n="form.submit">Iniziamo a collaborare</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-                    </button>
-                </form>
+          </div>
+
+          <aside class="agency-highlights" aria-label="Vantaggi per partner e agenzie">
+            <div class="agency-stat">
+              <span class="agency-stat-label">Modalità operativa</span>
+              <strong>White-label o affiancamento diretto</strong>
+              <p>Consegna codice ordinato, documentato e pronto per i tuoi repository Git.</p>
             </div>
+            <div class="agency-stat">
+              <span class="agency-stat-label">Web 3D sostenibile</span>
+              <strong>Esperienze interattive senza rallentamenti</strong>
+              <p>Scene 3D mirate per arredo, prodotto e showroom, con degradazione elegante su mobile.</p>
+            </div>
+          </aside>
         </div>
+      </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <a href="#hero" class="footer-logo">
-                    <span class="logo-bracket">{</span> dev <span class="logo-bracket">}</span>
-                </a>
-                <p class="footer-text" data-i18n-html="footer.text">Progettato, sviluppato e deployato con <span class="heart">♥</span> e tanto codice</p>
-                <p class="footer-copyright">&copy; 2026 · Full-Stack Web Developer</p>
-            </div>
+    <!-- 5. PACCHETTI, TABELLA COMPARATIVA & PIANI CARE -->
+    <section class="section" id="pacchetti" aria-labelledby="pacchetti-title">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="section-eyebrow">Offerta chiara &amp; preventivi trasparenti</p>
+          <h2 id="pacchetti-title" class="section-title">
+            Tre soluzioni calibrate sugli obiettivi della tua azienda
+          </h2>
+          <p class="section-lead">
+            Ogni progetto parte da un preventivo scritto con tempi e attività ben definiti. Scegli la base più vicina alle tue esigenze o richiedi un'analisi gratuita per capire da dove partire.
+          </p>
         </div>
-    </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script src="script.js"></script>
+        <div class="pricing-grid">
+          <!-- Pacchetto 1 -->
+          <article class="pricing-card" data-reveal>
+            <div class="pricing-head">
+              <span class="pricing-tier">Essenziale &amp; Veloce</span>
+              <h3>Sito Vetrina Pro</h3>
+              <p class="pricing-price"><span class="price-prefix">da</span> € 1.200</p>
+              <p class="pricing-timeline">Consegna indicativa: 2–3 settimane</p>
+            </div>
+            <p class="pricing-desc">
+              Ideale per artigiani, studi professionali e PMI locali che vogliono una presenza credibile, veloce e pronta a ricevere richieste.
+            </p>
+            <ul class="pricing-features">
+              <li>4–6 pagine progettate su misura (Home, Servizi, Chi Siamo, Progetti, Contatti)</li>
+              <li>Design responsive mobile-first ad alte prestazioni (PageSpeed 95+)</li>
+              <li>Modulo richiesta preventivo + pulsante WhatsApp e chiamata diretta</li>
+              <li>SEO tecnica di base e impostazione per ricerche locali</li>
+              <li>30 giorni di garanzia correttiva post-lancio inclusi</li>
+            </ul>
+            <a href="#contatti" class="btn btn-secondary btn-full" data-select-package="vetrina">
+              Richiedi Vetrina Pro
+            </a>
+          </article>
+
+          <!-- Pacchetto 2 (Consigliato) -->
+          <article class="pricing-card pricing-card--featured" data-reveal>
+            <div class="pricing-head">
+              <span class="badge badge--teal pricing-badge">Consigliato per PMI</span>
+              <h3>Sito Aziendale Business</h3>
+              <p class="pricing-price"><span class="price-prefix">da</span> € 2.200</p>
+              <p class="pricing-timeline">Consegna indicativa: 3–5 settimane</p>
+            </div>
+            <p class="pricing-desc">
+              Pensato per aziende strutturate, showroom e imprese che vogliono gestire contenuti in autonomia e generare contatti qualificati con continuità.
+            </p>
+            <ul class="pricing-features">
+              <li>8–12 pagine strutturate per servizi, casi studio e settori</li>
+              <li>Pannello di gestione autonoma (Headless CMS) + breve video-guida</li>
+              <li>Revisione testi e percorsi di conversione orientati al cliente</li>
+              <li>Analytics privacy-friendly per monitorare visite e richieste</li>
+              <li>SEO locale avanzata, prestazioni ottimizzate e 30 giorni di garanzia</li>
+            </ul>
+            <a href="#contatti" class="btn btn-primary btn-full" data-select-package="business">
+              Richiedi Aziendale Business
+            </a>
+          </article>
+
+          <!-- Pacchetto 3 -->
+          <article class="pricing-card" data-reveal>
+            <div class="pricing-head">
+              <span class="pricing-tier">Su Misura &amp; Interattivo</span>
+              <h3>Esperienza Custom &amp; Web 3D</h3>
+              <p class="pricing-price"><span class="price-prefix">da</span> € 3.500</p>
+              <p class="pricing-timeline">Consegna indicativa: 5–8 settimane</p>
+            </div>
+            <p class="pricing-desc">
+              Per brand di arredamento, manifattura, hospitality o aziende che richiedono funzionalità dedicate, multilingua o vetrine 3D interattive.
+            </p>
+            <ul class="pricing-features">
+              <li>Vetrina o configuratore prodotto WebGL / 3D ottimizzato con fallback mobile</li>
+              <li>Funzionalità su misura: booking diretto, multilingua, API o integrazione CRM</li>
+              <li>Architettura scalabile React / Next.js progettata per durare</li>
+              <li>Collaudo approfondito cross-device e ottimizzazione Core Web Vitals</li>
+              <li>Affiancamento al lancio + 30 giorni di garanzia inclusi</li>
+            </ul>
+            <a href="#contatti" class="btn btn-secondary btn-full" data-select-package="custom3d">
+              Richiedi Custom &amp; 3D
+            </a>
+          </article>
+        </div>
+
+        <!-- Tabella Comparativa Rapida -->
+        <div class="comparison-table-block" data-reveal>
+          <h3 class="subsection-title">Confronto rapido dei pacchetti</h3>
+          <div class="table-wrap" role="region" aria-label="Tabella comparativa pacchetti" tabindex="0">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Caratteristica</th>
+                  <th scope="col">Sito Vetrina Pro</th>
+                  <th scope="col" class="col-featured">Aziendale Business</th>
+                  <th scope="col">Custom &amp; Web 3D</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Pagine incluse</th>
+                  <td>4–6 pagine</td>
+                  <td class="col-featured">8–12 pagine</td>
+                  <td>Architettura su misura</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tempi indicativi</th>
+                  <td>2–3 settimane</td>
+                  <td class="col-featured">3–5 settimane</td>
+                  <td>5–8 settimane</td>
+                </tr>
+                <tr>
+                  <th scope="row">Modifica autonoma testi/foto</th>
+                  <td>Opzionale</td>
+                  <td class="col-featured">Inclusa (Headless CMS)</td>
+                  <td>Inclusa + flussi custom</td>
+                </tr>
+                <tr>
+                  <th scope="row">SEO tecnica &amp; velocità</th>
+                  <td>Base (PageSpeed 95+)</td>
+                  <td class="col-featured">Avanzata + Analytics</td>
+                  <td>Avanzata + Multi-lingua / 3D</td>
+                </tr>
+                <tr>
+                  <th scope="row">Garanzia post-lancio</th>
+                  <td>30 giorni</td>
+                  <td class="col-featured">30 giorni</td>
+                  <td>30 giorni + affiancamento</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Piani di Manutenzione & Assistenza Care -->
+        <div class="care-block" data-reveal>
+          <div class="care-header">
+            <div>
+              <p class="section-eyebrow">Assistenza continuativa opzionale</p>
+              <h3>Piani di Manutenzione &amp; Supporto Care</h3>
+              <p>Attivabili solo se desideri delegare aggiornamenti, backup e piccoli interventi dopo i 30 giorni di garanzia inclusi. Nessun obbligo: dominio e hosting restano sempre intestati alla tua azienda.</p>
+            </div>
+          </div>
+
+          <div class="care-grid">
+            <article class="care-card">
+              <div class="care-card-top">
+                <h4>Care Base</h4>
+                <p class="care-price"><strong>€ 49</strong>/mese <span>oppure € 490/anno</span></p>
+              </div>
+              <ul class="care-list">
+                <li>Monitoraggio uptime e disponibilità del sito</li>
+                <li>Aggiornamenti di sicurezza e backup periodici</li>
+                <li>Piccole modifiche di testi, orari o foto incluse ogni mese</li>
+              </ul>
+              <a href="#contatti" class="btn btn-ghost btn-sm" data-select-package="care">Richiedi info su Care Base →</a>
+            </article>
+
+            <article class="care-card care-card--pro">
+              <div class="care-card-top">
+                <h4>Care Pro</h4>
+                <p class="care-price"><strong>€ 99</strong>/mese <span>oppure € 990/anno</span></p>
+              </div>
+              <ul class="care-list">
+                <li>Tutto quanto incluso in Care Base con priorità d'intervento</li>
+                <li>Nuove sezioni leggere, promozioni stagionali e ottimizzazione continua</li>
+                <li>Report trimestrale su prestazioni, visite e richieste generate</li>
+              </ul>
+              <a href="#contatti" class="btn btn-ghost btn-sm" data-select-package="care">Richiedi info su Care Pro →</a>
+            </article>
+          </div>
+
+          <p class="pricing-footnote">
+            Nota: dominio, hosting e codice restano al 100% di proprietà del cliente. I prezzi indicati sono orientativi e vengono confermati con preventivo scritto prima dell'inizio dei lavori.
+          </p>
+          <!-- TODO Go-Live P.IVA 2027: aggiungere nota fiscale di legge (P.IVA, trattamento IVA e imposta di bollo ove prevista) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COME LAVORIAMO (4 STEP) -->
+    <section class="section section--subtle" id="metodo" aria-labelledby="metodo-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Metodo trasparente</p>
+          <h2 id="metodo-title" class="section-title">
+            Come lavoriamo insieme, in 4 fasi chiare
+          </h2>
+          <p class="section-lead">
+            Niente gergo tecnico inutile né mesi di attesa senza notizie. Ogni passaggio ha una consegna visibile e un momento di confronto diretto.
+          </p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step" data-reveal>
+            <span class="process-num" aria-hidden="true">01</span>
+            <h3>Analisi Gratuita &amp; Kick-off</h3>
+            <p>Valutiamo il tuo sito attuale (o la tua idea), i concorrenti in zona e gli obiettivi commerciali. Ricevi un preventivo chiaro con tempi e fasi.</p>
+          </li>
+
+          <li class="process-step" data-reveal>
+            <span class="process-num" aria-hidden="true">02</span>
+            <h3>Anteprima Navigabile</h3>
+            <p>Prima di finalizzare tutto, vedi una bozza reale della struttura e dello stile grafico per validare testi, immagini e facilità di contatto.</p>
+          </li>
+
+          <li class="process-step" data-reveal>
+            <span class="process-num" aria-hidden="true">03</span>
+            <h3>Sviluppo &amp; Collaudo</h3>
+            <p>Costruisco il sito su codice veloce e pulito, testato su smartphone e desktop, con 2 cicli di revisione inclusi per rifinire ogni dettaglio.</p>
+          </li>
+
+          <li class="process-step" data-reveal>
+            <span class="process-num" aria-hidden="true">04</span>
+            <h3>Messa Online &amp; Garanzia 30 gg</h3>
+            <p>Pubblicazione sul tuo dominio, breve formazione per l'uso autonomo e 30 giorni di garanzia correttiva inclusa dopo il lancio.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. CHI SONO & TERRITORIO -->
+    <section class="section" id="chi-sono" aria-labelledby="chi-sono-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content" data-reveal>
+            <p class="section-eyebrow">Chi sono &amp; Territorio</p>
+            <h2 id="chi-sono-title" class="section-title">
+              Un unico referente tecnico, con base a Cantù e operatività in tutta Italia
+            </h2>
+            <p class="about-text">
+              Sono <strong>Christian Colombo</strong>, sviluppatore web specializzato in siti aziendali veloci e soluzioni digitali su misura per PMI, artigiani, showroom e studi professionali.
+            </p>
+            <p class="about-text">
+              Lavorare con me significa avere un interlocutore diretto dalla prima analisi fino alla pubblicazione — senza rimpalli tra commerciali e operatori. Se la tua azienda si trova tra <strong>Cantù, Como, Monza e Brianza o Milano Nord</strong>, possiamo iniziare anche con un incontro conoscitivo di persona; per il resto d'Italia operiamo con la stessa rapidità in videochiamata e da remoto.
+            </p>
+          </div>
+
+          <div class="about-card" data-reveal>
+            <h3 class="about-card-title">Cosa garantisco su ogni progetto</h3>
+            <ul class="about-list">
+              <li>
+                <strong>Chiarezza prima di firmare</strong>
+                <span>Preventivo scritto, fasi definite e zero costi nascosti a fine lavoro.</span>
+              </li>
+              <li>
+                <strong>Tecnologia al servizio del business</strong>
+                <span>Scelte tecniche concrete per velocità, sicurezza e durata nel tempo — mai complessità inutile.</span>
+              </li>
+              <li>
+                <strong>Proprietà totale al cliente</strong>
+                <span>Dominio, hosting, account e codice sorgente restano sempre intestati alla tua azienda.</span>
+              </li>
+              <li>
+                <strong>Risposte rapide</strong>
+                <span>Aggiornamenti costanti durante lo sviluppo e risposta garantita entro 24 ore lavorative.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ (ACCORDION ACCESSIBILE) -->
+    <section class="section section--subtle" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="section-eyebrow">Risposte chiare</p>
+          <h2 id="faq-title" class="section-title">Domande frequenti</h2>
+          <p class="section-lead">
+            I dubbi più comuni degli imprenditori prima di rifare o lanciare il sito aziendale.
+          </p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
+                <span>Quanto tempo serve per mettere online il nuovo sito?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>Per un <strong>Sito Vetrina Pro</strong> i tempi medi sono di <strong>2–3 settimane</strong> dal momento in cui definiamo testi e materiale fotografico. Un <strong>Sito Aziendale Business</strong> richiede indicativamente <strong>3–5 settimane</strong>, mentre i progetti Custom o con elementi 3D vengono pianificati su <strong>5–8 settimane</strong>.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Il dominio e l'hosting restano di mia proprietà?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p><strong>Sì, sempre al 100%.</strong> Dominio, spazio hosting e codice sorgente vengono intestati direttamente alla tua azienda: mantieni pieno controllo dei tuoi asset digitali e non sei mai legato a fornitori o piattaforme proprietarie.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>Potrò modificare in autonomia testi, foto o nuovi progetti?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Certamente. Nel pacchetto <strong>Aziendale Business</strong> (e opzionalmente sugli altri) integro un pannello di gestione essenziale e pulito, accompagnato da una breve video-guida personalizzata per aggiornare testi, immagini o lavori in autonomia senza rischiare di rovinare la grafica.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Qual è la differenza rispetto a un classico sito WordPress con template?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>I siti basati su template pesanti e decine di plugin tendono a rallentare su smartphone, richiedere aggiornamenti rischiosi ed essere più esposti a problemi di sicurezza. Un sito realizzato con codice moderno e pulito si apre in meno di un secondo, è molto più stabile e dura più a lungo senza manutenzione invasiva.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
+                <span>Cosa serve da parte mia per iniziare?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Solo una chiamata conoscitiva di 15–20 minuti (o un incontro in sede se sei in zona Cantù/Como/Brianza) per capire i tuoi servizi e il tuo cliente tipo. Se non hai ancora i testi pronti, ti guido con domande mirate per strutturarli in modo chiaro e persuasivo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-6" aria-expanded="false" aria-controls="faq-panel-6">
+                <span>Cosa succede dopo la pubblicazione del sito?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="faq-panel" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>Hai <strong>30 giorni di garanzia correttiva inclusi</strong> per qualsiasi assestamento post-lancio. Successivamente puoi gestire il sito in totale autonomia oppure attivare uno dei piani opzionali <strong>Care Base</strong> o <strong>Care Pro</strong> se preferisci avere un referente fisso per monitoraggio, backup e aggiornamenti mensili.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTATTI & ANALISI GRATUITA -->
+    <section class="section" id="contatti" aria-labelledby="contatti-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <p class="section-eyebrow">Iniziamo da una valutazione concreta</p>
+            <h2 id="contatti-title" class="section-title">
+              Richiedi l'analisi gratuita del tuo sito o un preventivo
+            </h2>
+            <p class="contact-lead">
+              Compila il modulo in un minuto: se hai già un sito web, inserisci l'indirizzo per ricevere una diagnosi breve e operativa senza alcun impegno.
+            </p>
+
+            <div class="analysis-box">
+              <h3>Cosa include l'analisi gratuita</h3>
+              <ul class="analysis-list">
+                <li>Controllo velocità reale e leggibilità da smartphone</li>
+                <li>Verifica chiarezza dell'offerta e percorso verso la richiesta di preventivo</li>
+                <li>3 interventi prioritari concreti per migliorare subito risultati e credibilità</li>
+              </ul>
+            </div>
+
+            <dl class="contact-details">
+              <div class="contact-detail-row">
+                <dt>Tempi di risposta</dt>
+                <dd>Entro 24 ore lavorative</dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Zona operativa</dt>
+                <dd>Cantù (CO) · Como · Monza Brianza · Remoto in tutta Italia</dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Profili professionali</dt>
+                <dd class="contact-social-links">
+                  <a href="https://www.linkedin.com/in/christian-colombo-783b6a262/" class="text-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <span aria-hidden="true">·</span>
+                  <a href="https://github.com/loscai" class="text-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </dd>
+              </div>
+            </dl>
+            <!-- TODO Go-Live dominio: aggiungere indirizzo email professionale su dominio -->
+          </div>
+
+          <div class="contact-form-card" data-reveal>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Nome e cognome <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Es. Marco Rossi"
+                    required
+                    aria-describedby="name-error"
+                  >
+                  <p class="field-error" id="name-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="company">Azienda / Attività <span class="optional-mark">(opzionale)</span></label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    autocomplete="organization"
+                    placeholder="Es. Arredi Rossi S.r.l."
+                    aria-describedby="company-error"
+                  >
+                  <p class="field-error" id="company-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="nome@azienda.it"
+                    required
+                    aria-describedby="email-error"
+                  >
+                  <p class="field-error" id="email-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="website">Sito web attuale <span class="optional-mark">(opzionale)</span></label>
+                  <input
+                    type="url"
+                    id="website"
+                    name="website"
+                    inputmode="url"
+                    placeholder="es. www.tuaazienda.it"
+                    aria-describedby="website-error"
+                  >
+                  <p class="field-error" id="website-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Di cosa hai bisogno? <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="subject" name="subject" required aria-describedby="subject-error">
+                  <option value="">Seleziona un'opzione...</option>
+                  <option value="analisi">Analisi gratuita del sito attuale</option>
+                  <option value="vetrina">Sito Vetrina Pro (da € 1.200)</option>
+                  <option value="business">Sito Aziendale Business (da € 2.200)</option>
+                  <option value="custom3d">Esperienza Custom &amp; Web 3D (da € 3.500)</option>
+                  <option value="care">Piani di Manutenzione Care (Base / Pro)</option>
+                  <option value="agenzia">Collaborazione per Agenzia / White-label</option>
+                  <option value="altro">Altra richiesta</option>
+                </select>
+                <p class="field-error" id="subject-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Raccontami il tuo obiettivo o problema attuale <span class="required-mark" aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Es. Abbiamo un sito vecchio che da telefono si vede male e vorremmo ricevere più richieste di preventivo..."
+                  required
+                  aria-describedby="message-error"
+                ></textarea>
+                <p class="field-error" id="message-error" role="alert"></p>
+              </div>
+
+              <!-- Campo honeypot anti-spam invisibile -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website_confirm">Lascia vuoto questo campo</label>
+                <input type="text" id="website_confirm" name="website_confirm" tabindex="-1" autocomplete="off">
+              </div>
+
+              <p class="form-privacy-note">
+                I dati inseriti vengono utilizzati esclusivamente per rispondere alla tua richiesta di contatto o analisi, senza iscrizioni a newsletter né cessione a terzi.
+              </p>
+
+              <button type="submit" id="submit-btn" class="btn btn-primary btn-lg btn-full">
+                Invia richiesta gratuita
+              </button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-copyright">
+          &copy; 2026 Christian Colombo — Sviluppo Web &amp; Soluzioni Digitali · Cantù (CO)
+        </p>
+        <p class="footer-sub">
+          Siti web veloci e su misura per PMI tra Cantù, Como, Brianza e da remoto in tutta Italia.
+        </p>
+        <!-- TODO Go-Live P.IVA 2027: inserire numero P.IVA, qualifica Libero Professionista, dicitura fiscale di legge e link a Privacy & Cookie Policy -->
+      </div>
+
+      <nav class="footer-nav" aria-label="Link rapidi footer">
+        <a href="#soluzioni">Soluzioni</a>
+        <a href="#progetti">Progetti</a>
+        <a href="#pacchetti">Pacchetti</a>
+        <a href="#metodo">Metodo</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/christian-colombo-783b6a262/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/loscai" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS SDK v4 + Moduli JS ES -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

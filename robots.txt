@@ -1,6 +1,7 @@
-# robots.txt - Christian Colombo Portfolio
+# robots.txt — Christian Colombo | Sviluppo Web & Soluzioni Digitali
+# TODO Go-Live: aggiornare il dominio nella riga Sitemap se il dominio definitivo cambia.
+
 User-agent: *
 Allow: /
 
-# Sitemap
 Sitemap: https://christiancolombo.dev/sitemap.xml
