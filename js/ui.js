@@ -89,7 +89,8 @@ export function initHeader() {
 }
 
 /**
- * Selettore tab accessibile (WAI-ARIA Tabs) per i benchmark PMI nella sezione #dati.
+ * Selettore tab accessibile (WAI-ARIA Tabs) per i benchmark PMI nella sezione #dati,
+ * con pillola scorrevole fluida e transizione direzionale dei pannelli/barre.
  */
 export function initBenchmarkTabs() {
   const tablist = document.querySelector('.benchmark-tabs');
@@ -98,7 +99,36 @@ export function initBenchmarkTabs() {
   const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
   if (!tabs.length) return;
 
+  const indicator = document.createElement('span');
+  indicator.className = 'benchmark-tab-indicator';
+  indicator.setAttribute('aria-hidden', 'true');
+  tablist.prepend(indicator);
+
+  let activeIndex = Math.max(
+    0,
+    tabs.findIndex((tab) => tab.getAttribute('aria-selected') === 'true')
+  );
+
+  const syncIndicator = (targetTab, { animate = false } = {}) => {
+    if (!targetTab) return;
+    const { offsetLeft, offsetTop, offsetWidth, offsetHeight } = targetTab;
+    if (!offsetWidth || !offsetHeight) return;
+
+    tablist.classList.toggle('is-indicator-animated', animate);
+    indicator.style.width = `${offsetWidth}px`;
+    indicator.style.height = `${offsetHeight}px`;
+    indicator.style.transform = `translate3d(${offsetLeft}px, ${offsetTop}px, 0)`;
+    tablist.classList.add('is-indicator-ready');
+  };
+
   const activateTab = (targetTab, { moveFocus = false } = {}) => {
+    const nextIndex = tabs.indexOf(targetTab);
+    if (nextIndex === -1) return;
+
+    const isSameTab = nextIndex === activeIndex;
+    const enterClass = nextIndex >= activeIndex ? 'is-entering-right' : 'is-entering-left';
+    activeIndex = nextIndex;
+
     tabs.forEach((tab) => {
       const isSelected = tab === targetTab;
       tab.setAttribute('aria-selected', String(isSelected));
@@ -107,15 +137,45 @@ export function initBenchmarkTabs() {
       const panelId = tab.getAttribute('aria-controls');
       if (!panelId) return;
       const panel = document.getElementById(panelId);
-      if (panel) {
-        panel.hidden = !isSelected;
+      if (!panel) return;
+
+      panel.classList.remove('is-entering-right', 'is-entering-left');
+      panel.hidden = !isSelected;
+
+      if (isSelected && !isSameTab) {
+        void panel.offsetWidth;
+        panel.classList.add(enterClass);
       }
     });
+
+    syncIndicator(targetTab, { animate: true });
 
     if (moveFocus) {
       targetTab.focus();
     }
   };
+
+  // Posizionamento iniziale della pillola (e riallineamento su font/resize)
+  syncIndicator(tabs[activeIndex], { animate: false });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => syncIndicator(tabs[activeIndex], { animate: false }));
+  }
+
+  let resizeRaf = 0;
+  const handleResize = () => {
+    if (resizeRaf) return;
+    resizeRaf = window.requestAnimationFrame(() => {
+      resizeRaf = 0;
+      syncIndicator(tabs[activeIndex], { animate: false });
+    });
+  };
+
+  if (typeof window.ResizeObserver !== 'undefined') {
+    const ro = new ResizeObserver(handleResize);
+    ro.observe(tablist);
+  } else {
+    window.addEventListener('resize', handleResize, { passive: true });
+  }
 
   tablist.addEventListener('click', (event) => {
     const tab = event.target.closest('[role="tab"]');
