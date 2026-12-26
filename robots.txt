@@ -1,7 +1,7 @@
 # robots.txt — Christian Colombo | Sviluppo Web & Soluzioni Digitali
-# TODO Go-Live: aggiornare il dominio nella riga Sitemap se il dominio definitivo cambia.
+# Aggiornare il dominio nella riga Sitemap quando sarà attivo un dominio proprietario.
 
 User-agent: *
 Allow: /
 
-Sitemap: https://christiancolombo.dev/sitemap.xml
+Sitemap: https://loscai.github.io/Portfolio/sitemap.xml
