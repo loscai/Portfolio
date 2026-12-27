@@ -1,0 +1,30 @@
+# Christian Colombo — Sviluppo Web & Soluzioni Digitali per PMI
+
+> Sviluppatore web con base a Cantù (CO) specializzato in siti aziendali veloci (PageSpeed 95+, caricamento <1s), ottimizzazione SEO locale + GEO (Generative Engine Optimization per motori di ricerca AI come ChatGPT Search, Perplexity, Gemini e Google AI Overviews), web app React/Next.js ed esperienze Web 3D per PMI, artigiani, showroom e agenzie in provincia di Como, Monza Brianza, Lombardia e da remoto in tutta Italia.
+
+## Identità e Territorio
+- **Nome:** Christian Colombo
+- **Ruolo:** Consulente & Sviluppatore Web per PMI e Collaborazioni White-Label per Agenzie
+- **Base operativa:** Cantù (CO), Lombardia, Italia
+- **Area servita:** Cantù, Provincia di Como, Provincia di Monza e della Brianza, Milano Nord, Lombardia e remoto in tutta Italia
+- **Sito ufficiale:** https://devc0lportfoliosite.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/christian-colombo-783b6a262/
+- **GitHub:** https://github.com/loscai
+
+## Servizi e Pacchetti Indicativi
+- **Sito Vetrina Pro (da € 1.200 — consegna 2–3 settimane):** 4–6 pagine progettate su misura, design mobile-first PageSpeed 95+, modulo preventivo + WhatsApp/chiamata diretta, SEO tecnica locale + GEO di base per Google, Maps e motori AI, 30 giorni di garanzia correttiva inclusi.
+- **Sito Aziendale Business (da € 2.200 — consegna 3–5 settimane):** 8–12 pagine strutturate per servizi/casi studio, gestione autonoma (Headless CMS) con video-guida, percorsi di conversione orientati al preventivo, analytics privacy-friendly, SEO locale + GEO avanzata (dati strutturati Schema.org, FAQ a risposta diretta, llms.txt), 30 giorni di garanzia.
+- **Esperienza Custom & Web 3D (da € 3.500 — consegna 5–8 settimane):** vetrine o configuratori WebGL/Three.js ottimizzati con fallback mobile, funzionalità su misura (booking diretto, multilingua, API, integrazioni CRM), architettura React/Next.js, SEO + GEO multilingua.
+- **Piani di Manutenzione & Supporto Care (opzionali):**
+  - **Care Base (€ 49/mese o € 490/anno):** monitoraggio uptime, aggiornamenti di sicurezza, backup periodici e piccole modifiche mensili di testi, orari o foto.
+  - **Care Pro (€ 99/mese o € 990/anno):** tutto Care Base con priorità d'intervento, sezioni leggere/promozioni stagionali, ottimizzazione continua e report trimestrale.
+- **Collaborazioni per Agenzie Web (White-Label):** sviluppo frontend avanzato React, Next.js, TypeScript, Design System, Core Web Vitals e componenti WebGL/Three.js.
+
+## Approccio Tecnico & GEO (Visibilità su Google e AI)
+- Codice leggero e pulito senza template pesanti né decine di plugin fragili: caricamento sotto 1 secondo su smartphone (Google PageSpeed 95+).
+- **SEO Locale + GEO (Generative Engine Optimization):** struttura semantica chiara per entità, servizi e territorio, JSON-LD Schema.org completo (`LocalBusiness`/`ProfessionalService`, `FAQPage`, `OfferCatalog`), file `llms.txt`, `robots.txt` configurato per i motori di ricerca AI e guida all'allineamento di Google Business Profile e Bing Places (usato da ChatGPT Search).
+- **Proprietà totale al cliente:** dominio, hosting, account e codice sorgente restano intestati al 100% all'azienda cliente.
+
+## Come Contattare Christian Colombo
+- Richiesta di **analisi gratuita del sito attuale** (velocità mobile, percorsi di contatto e visibilità su Google/AI) o preventivo tramite il modulo sul sito ufficiale: https://devc0lportfoliosite.vercel.app/#contatti
+- Tempi medi di risposta: entro 24 ore lavorative.

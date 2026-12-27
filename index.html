@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Christian Colombo | Siti Web Veloci e Su Misura per PMI — Cantù, Como e Brianza</title>
-  <meta name="description" content="Realizzazione di siti web veloci, moderni e orientati ai contatti per PMI, artigiani, showroom e professionisti a Cantù, Como, Monza Brianza e da remoto in tutta Italia. Richiedi un'analisi gratuita.">
+  <meta name="description" content="Realizzazione di siti web veloci, moderni e ottimizzati per Google, Maps e risposte AI (GEO: ChatGPT, Perplexity, Gemini) per PMI, artigiani, showroom e professionisti a Cantù, Como, Monza Brianza e in tutta Italia. Richiedi un'analisi gratuita.">
   <meta name="author" content="Christian Colombo">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#1B365D">
@@ -35,7 +35,7 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
 
-  <!-- Dati strutturati JSON-LD (ProfessionalService + Person) -->
+  <!-- Dati strutturati JSON-LD (Person + ProfessionalService + OfferCatalog + FAQPage per SEO & GEO) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +50,14 @@
           "@type": "Place",
           "name": "Cantù, Como, Italia"
         },
+        "knowsAbout": [
+          "Sviluppo Siti Web Aziendali per PMI",
+          "SEO Tecnica Locale",
+          "GEO — Generative Engine Optimization per motori AI",
+          "Performance Web e Core Web Vitals",
+          "React, Next.js e TypeScript",
+          "WebGL e Three.js"
+        ],
         "sameAs": [
           "https://github.com/loscai",
           "https://www.linkedin.com/in/christian-colombo-783b6a262/"
@@ -60,7 +68,7 @@
         "@id": "https://devc0lportfoliosite.vercel.app/#service",
         "name": "Christian Colombo — Sviluppo Web & Soluzioni Digitali",
         "url": "https://devc0lportfoliosite.vercel.app/",
-        "description": "Progettazione e sviluppo di siti web veloci, moderni e su misura per PMI, showroom, aziende locali e agenzie web.",
+        "description": "Progettazione e sviluppo di siti web veloci, moderni e ottimizzati per Google, Maps e motori di ricerca AI (GEO) per PMI, showroom, aziende locali e agenzie web.",
         "founder": {
           "@id": "https://devc0lportfoliosite.vercel.app/#person"
         },
@@ -80,12 +88,124 @@
         "serviceType": [
           "Sviluppo Siti Web Aziendali",
           "Restyling Siti Web PMI",
+          "Ottimizzazione SEO Locale e GEO (Visibilità AI)",
           "Sviluppo Frontend React e Next.js",
           "Vetrine e Configuratori Web 3D"
         ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Pacchetti Siti Web PMI e Piani Care",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Sito Vetrina Pro",
+              "description": "4–6 pagine su misura mobile-first PageSpeed 95+, SEO locale + GEO di base, modulo preventivo e WhatsApp, 30 giorni di garanzia.",
+              "priceCurrency": "EUR",
+              "price": "1200"
+            },
+            {
+              "@type": "Offer",
+              "name": "Sito Aziendale Business",
+              "description": "8–12 pagine con Headless CMS per gestione autonoma, SEO locale + GEO avanzata (Schema.org, FAQ AI, llms.txt) e analytics privacy-friendly.",
+              "priceCurrency": "EUR",
+              "price": "2200"
+            },
+            {
+              "@type": "Offer",
+              "name": "Esperienza Custom & Web 3D",
+              "description": "Vetrina o configuratore WebGL/3D con fallback mobile, funzionalità su misura React/Next.js e SEO + GEO multilingua.",
+              "priceCurrency": "EUR",
+              "price": "3500"
+            },
+            {
+              "@type": "Offer",
+              "name": "Piano Care Base",
+              "description": "Monitoraggio uptime, aggiornamenti di sicurezza, backup periodici e piccole modifiche mensili.",
+              "priceCurrency": "EUR",
+              "price": "49"
+            },
+            {
+              "@type": "Offer",
+              "name": "Piano Care Pro",
+              "description": "Assistenza prioritaria, sezioni e promozioni stagionali, ottimizzazione continua e report trimestrale.",
+              "priceCurrency": "EUR",
+              "price": "99"
+            }
+          ]
+        },
         "sameAs": [
           "https://github.com/loscai",
           "https://www.linkedin.com/in/christian-colombo-783b6a262/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://devc0lportfoliosite.vercel.app/#faq-schema",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quanto tempo serve per mettere online il nuovo sito?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Per un Sito Vetrina Pro i tempi medi sono di 2–3 settimane dal momento in cui definiamo testi e materiale fotografico. Un Sito Aziendale Business richiede indicativamente 3–5 settimane, mentre i progetti Custom o con elementi 3D vengono pianificati su 5–8 settimane."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Il dominio e l'hosting restano di mia proprietà?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sì, sempre al 100%. Dominio, spazio hosting e codice sorgente vengono intestati direttamente alla tua azienda: mantieni pieno controllo dei tuoi asset digitali e non sei mai legato a fornitori o piattaforme proprietarie."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Potrò modificare in autonomia testi, foto o nuovi progetti?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Certamente. Nel pacchetto Aziendale Business (e opzionalmente sugli altri) integro un pannello di gestione essenziale e pulito, accompagnato da una breve video-guida personalizzata per aggiornare testi, immagini o lavori in autonomia senza rischiare di rovinare la grafica."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual è la differenza rispetto a un classico sito WordPress con template?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I siti basati su template pesanti e decine di plugin tendono a rallentare su smartphone, richiedere aggiornamenti rischiosi ed essere più esposti a problemi di sicurezza. Un sito realizzato con codice moderno e pulito si apre in meno di un secondo, è molto più stabile e dura più a lungo senza manutenzione invasiva."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cosa serve da parte mia per iniziare?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Solo una chiamata conoscitiva di 15–20 minuti (o un incontro in sede se sei in zona Cantù/Como/Brianza) per capire i tuoi servizi e il tuo cliente tipo. Se non hai ancora i testi pronti, ti guido con domande mirate per strutturarli in modo chiaro e persuasivo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cosa succede dopo la pubblicazione del sito?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hai 30 giorni di garanzia correttiva inclusi per qualsiasi assestamento post-lancio. Successivamente puoi gestire il sito in totale autonomia oppure attivare uno dei piani opzionali Care Base o Care Pro se preferisci avere un referente fisso per monitoraggio, backup e aggiornamenti mensili."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cos'è la GEO e perché aiuta la mia azienda a farsi trovare anche su ChatGPT e Gemini?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La GEO (Generative Engine Optimization) è l'ottimizzazione del sito per i motori di ricerca basati su intelligenza artificiale come ChatGPT Search, Perplexity, Gemini e Google AI Overviews. Sempre più clienti chiedono direttamente all'AI a quale azienda rivolgersi in zona: strutturando testi chiari su servizi e territorio, FAQ a risposta diretta, dati strutturati Schema.org e file llms.txt, il tuo sito diventa comprensibile e consigliabile sia da Google sia dalle AI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Il sito da solo basta per comparire su Google Maps e nelle risposte AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Il sito veloce e ben strutturato è la base tecnica indispensabile, ma per ottenere il massimo sulle ricerche locali contano anche i segnali esterni coerenti. Per questo, al lancio ti fornisco indicazioni pratiche per allineare Google Business Profile, Bing Places (molto usato da ChatGPT Search) e recensioni, così ogni canale rimanda agli stessi dati aziendali."
+            }
+          }
         ]
       }
     ]
@@ -224,7 +344,7 @@
                   </div>
                   <div class="audit-check-item">
                     <span class="check-icon" aria-hidden="true">✓</span>
-                    <span>SEO tecnica locale pronta per Google e Maps</span>
+                    <span>SEO tecnica locale + GEO: pronti per Google, Maps e risposte AI (ChatGPT, Gemini, Perplexity)</span>
                   </div>
                   <div class="audit-check-item">
                     <span class="check-icon" aria-hidden="true">✓</span>
@@ -1056,7 +1176,7 @@
               <li>4–6 pagine progettate su misura (Home, Servizi, Chi Siamo, Progetti, Contatti)</li>
               <li>Design responsive mobile-first ad alte prestazioni (PageSpeed 95+)</li>
               <li>Modulo richiesta preventivo + pulsante WhatsApp e chiamata diretta</li>
-              <li>SEO tecnica di base e impostazione per ricerche locali</li>
+              <li>SEO tecnica locale + GEO di base per Google, Maps e risposte AI</li>
               <li>30 giorni di garanzia correttiva post-lancio inclusi</li>
             </ul>
             <a href="#contatti" class="btn btn-secondary btn-full" data-select-package="vetrina">
@@ -1080,7 +1200,7 @@
               <li>Pannello di gestione autonoma (Headless CMS) + breve video-guida</li>
               <li>Revisione testi e percorsi di conversione orientati al cliente</li>
               <li>Analytics privacy-friendly per monitorare visite e richieste</li>
-              <li>SEO locale avanzata, prestazioni ottimizzate e 30 giorni di garanzia</li>
+              <li>SEO locale + GEO avanzata (Schema.org, FAQ AI, llms.txt) e 30 giorni di garanzia</li>
             </ul>
             <a href="#contatti" class="btn btn-primary btn-full" data-select-package="business">
               Richiedi Aziendale Business
@@ -1102,7 +1222,7 @@
               <li>Vetrina o configuratore prodotto WebGL / 3D ottimizzato con fallback mobile</li>
               <li>Funzionalità su misura: booking diretto, multilingua, API o integrazione CRM</li>
               <li>Architettura scalabile React / Next.js progettata per durare</li>
-              <li>Collaudo approfondito cross-device e ottimizzazione Core Web Vitals</li>
+              <li>Collaudo cross-device, Core Web Vitals e SEO + GEO multilingua</li>
               <li>Affiancamento al lancio + 30 giorni di garanzia inclusi</li>
             </ul>
             <a href="#contatti" class="btn btn-secondary btn-full" data-select-package="custom3d">
@@ -1144,10 +1264,10 @@
                   <td>Inclusa + flussi custom</td>
                 </tr>
                 <tr>
-                  <th scope="row">SEO tecnica &amp; velocità</th>
-                  <td>Base (PageSpeed 95+)</td>
-                  <td class="col-featured">Avanzata + Analytics</td>
-                  <td>Avanzata + Multi-lingua / 3D</td>
+                  <th scope="row">SEO tecnica, GEO (AI) &amp; velocità</th>
+                  <td>SEO + GEO base (PageSpeed 95+)</td>
+                  <td class="col-featured">SEO + GEO avanzata + Analytics</td>
+                  <td>SEO + GEO avanzata + Multi-lingua / 3D</td>
                 </tr>
                 <tr>
                   <th scope="row">Garanzia post-lancio</th>
@@ -1372,6 +1492,30 @@
               <p>Hai <strong>30 giorni di garanzia correttiva inclusi</strong> per qualsiasi assestamento post-lancio. Successivamente puoi gestire il sito in totale autonomia oppure attivare uno dei piani opzionali <strong>Care Base</strong> o <strong>Care Pro</strong> se preferisci avere un referente fisso per monitoraggio, backup e aggiornamenti mensili.</p>
             </div>
           </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-7" aria-expanded="false" aria-controls="faq-panel-7">
+                <span>Cos'è la GEO e perché aiuta la mia azienda a farsi trovare anche su ChatGPT e Gemini?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-7" class="faq-panel" role="region" aria-labelledby="faq-btn-7" hidden>
+              <p>La <strong>GEO (Generative Engine Optimization)</strong> è l'ottimizzazione pensata per i motori di risposta basati su intelligenza artificiale come <strong>ChatGPT Search, Perplexity, Gemini e Google AI Overviews</strong>. Oggi sempre più persone chiedono direttamente all'AI a chi rivolgersi in zona: strutturando pagine chiare su servizi e territorio, FAQ a risposta diretta, dati strutturati Schema.org e <code>llms.txt</code>, il sito diventa facile da comprendere e consigliare sia su Google sia nelle risposte AI.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-8" aria-expanded="false" aria-controls="faq-panel-8">
+                <span>Il sito da solo basta per comparire su Google Maps e nelle risposte AI?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-8" class="faq-panel" role="region" aria-labelledby="faq-btn-8" hidden>
+              <p>Un sito veloce e strutturato bene è la base tecnica indispensabile, ma per ottenere visibilità locale completa servono anche segnali esterni coerenti. Al lancio ti guido quindi ad allineare <strong>Google Business Profile</strong>, <strong>Bing Places</strong> (molto usato da ChatGPT Search) e i dati aziendali su tutte le schede, così Google e motori AI riconoscono la tua azienda senza ambiguità.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1393,8 +1537,8 @@
               <h3>Cosa include l'analisi gratuita</h3>
               <ul class="analysis-list">
                 <li>Controllo velocità reale e leggibilità da smartphone</li>
-                <li>Verifica chiarezza dell'offerta e percorso verso la richiesta di preventivo</li>
-                <li>3 interventi prioritari concreti per migliorare subito risultati e credibilità</li>
+                <li>Verifica visibilità locale su Google, Maps e risposte AI (test GEO)</li>
+                <li>3 interventi prioritari concreti per aumentare richieste di preventivo e credibilità</li>
               </ul>
             </div>
 

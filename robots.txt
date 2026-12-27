@@ -1,7 +1,27 @@
 # robots.txt — Christian Colombo | Sviluppo Web & Soluzioni Digitali
-# Aggiornare il dominio nella riga Sitemap quando sarà attivo un dominio proprietario.
+# Aggiornare il dominio nelle righe Sitemap / LLMs quando sarà attivo un dominio proprietario.
 
 User-agent: *
 Allow: /
 
+# Crawler di ricerca e citazione AI (GEO — Generative Engine Optimization)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://devc0lportfoliosite.vercel.app/sitemap.xml
+# Scheda sintetica per motori AI: https://devc0lportfoliosite.vercel.app/llms.txt
