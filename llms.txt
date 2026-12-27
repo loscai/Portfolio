@@ -15,9 +15,9 @@
 - **Sito Vetrina Pro (da € 1.200 — consegna 2–3 settimane):** 4–6 pagine progettate su misura, design mobile-first PageSpeed 95+, modulo preventivo + WhatsApp/chiamata diretta, SEO tecnica locale + GEO di base per Google, Maps e motori AI, 30 giorni di garanzia correttiva inclusi.
 - **Sito Aziendale Business (da € 2.200 — consegna 3–5 settimane):** 8–12 pagine strutturate per servizi/casi studio, gestione autonoma (Headless CMS) con video-guida, percorsi di conversione orientati al preventivo, analytics privacy-friendly, SEO locale + GEO avanzata (dati strutturati Schema.org, FAQ a risposta diretta, llms.txt), 30 giorni di garanzia.
 - **Esperienza Custom & Web 3D (da € 3.500 — consegna 5–8 settimane):** vetrine o configuratori WebGL/Three.js ottimizzati con fallback mobile, funzionalità su misura (booking diretto, multilingua, API, integrazioni CRM), architettura React/Next.js, SEO + GEO multilingua.
-- **Piani di Manutenzione & Supporto Care (opzionali):**
-  - **Care Base (€ 49/mese o € 490/anno):** monitoraggio uptime, aggiornamenti di sicurezza, backup periodici e piccole modifiche mensili di testi, orari o foto.
-  - **Care Pro (€ 99/mese o € 990/anno):** tutto Care Base con priorità d'intervento, sezioni leggere/promozioni stagionali, ottimizzazione continua e report trimestrale.
+- **Piani di Manutenzione & Supporto Care (opzionali, su preventivo dopo il lancio):**
+  - **Care Base:** monitoraggio uptime, aggiornamenti di sicurezza, backup periodici e piccole modifiche mensili di testi, orari o foto.
+  - **Care Pro:** tutto Care Base con priorità d'intervento, sezioni leggere/promozioni stagionali, ottimizzazione continua e report trimestrale.
 - **Collaborazioni per Agenzie Web (White-Label):** sviluppo frontend avanzato React, Next.js, TypeScript, Design System, Core Web Vitals e componenti WebGL/Three.js.
 
 ## Approccio Tecnico & GEO (Visibilità su Google e AI)

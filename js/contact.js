@@ -52,6 +52,7 @@ export function initContactForm() {
     website: document.getElementById('website'),
     subject: document.getElementById('subject'),
     message: document.getElementById('message'),
+    privacyConsent: document.getElementById('privacy-consent'),
     honeypot: document.getElementById('website_confirm'),
   };
 
@@ -127,17 +128,24 @@ export function initContactForm() {
   };
 
   // Pulisce gli errori mentre l'utente corregge i campi
-  [fields.name, fields.company, fields.email, fields.website, fields.subject, fields.message].forEach(
-    (field) => {
-      if (!field) return;
-      const eventName = field.tagName === 'SELECT' ? 'change' : 'input';
-      field.addEventListener(eventName, () => {
-        if (field.getAttribute('aria-invalid') === 'true') {
-          clearFieldError(field);
-        }
-      });
-    }
-  );
+  [
+    fields.name,
+    fields.company,
+    fields.email,
+    fields.website,
+    fields.subject,
+    fields.message,
+    fields.privacyConsent,
+  ].forEach((field) => {
+    if (!field) return;
+    const eventName =
+      field.tagName === 'SELECT' || field.type === 'checkbox' ? 'change' : 'input';
+    field.addEventListener(eventName, () => {
+      if (field.getAttribute('aria-invalid') === 'true') {
+        clearFieldError(field);
+      }
+    });
+  });
 
   const validateForm = () => {
     clearAllErrors();
@@ -179,6 +187,13 @@ export function initContactForm() {
       markInvalid(
         fields.message,
         'Descrivi brevemente la tua esigenza (almeno 10 caratteri).'
+      );
+    }
+
+    if (fields.privacyConsent && !fields.privacyConsent.checked) {
+      markInvalid(
+        fields.privacyConsent,
+        'Conferma di aver preso visione dell\'Informativa Privacy prima di inviare la richiesta.'
       );
     }
 
